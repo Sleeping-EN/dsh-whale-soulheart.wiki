@@ -9,9 +9,9 @@ Soulheart（`dsh-whale-soulheart`）是面向 **DeepSeek Harness（DSH）** 中 
 ## 当前状态
 
 - 当前公开发布：**3.4.0**
-- `main`：**Candidate 4.0.0**（未发布；最终验收完成开发者自测，等待独立复核）
+- `main`：**Candidate 4.0.0**（未发布；最终发布门禁 READY，提交晟恩批准）
 - 当前形态：DSH 原生插件与独立 Document Mode 共享协议；状态写入由用户明确确认，心跳管理仍关闭
-- 不要将 Candidate 4.0.0 称为已发布；最终验收与风险见 [Release Readiness 报告](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/candidate-4.0.0-release-readiness.md)
+- 不要将 Candidate 4.0.0 称为已发布；最终验收与风险见 [Release Readiness 报告](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/candidate-4.0.0-final-release-gate.md)
 ## 从这里开始
 
 - [项目 README](https://github.com/Sleeping-EN/dsh-whale-soulheart) —— 项目是什么、模块概览与快速开始
@@ -29,7 +29,7 @@ Soulheart（`dsh-whale-soulheart`）是面向 **DeepSeek Harness（DSH）** 中 
 - [设计手记](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/Design-notes) —— 为什么模块可选、为什么使用状态文件、上下文保护的口径
 
 - [Credits 作者与致谢](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/Credits)
-- [Release Readiness](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/candidate-4.0.0-release-readiness.md)
+- [Release Readiness](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/candidate-4.0.0-final-release-gate.md)
 
 ## Wiki 收录范围
 
