@@ -1,6 +1,6 @@
 # 设计手记
 
-> 这份手记解释 Soulheart 3.3.0 文档协议背后的取舍，不是规范本身。若与主仓库的[模块清单](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/modules.md)、[上下文保护](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/context-protection.md)等文档冲突，以后者为准。
+> 这份手记解释 Soulheart 3.4.0 文档协议背后的取舍，不是规范本身。若与主仓库的[模块清单](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/modules.md)、[上下文保护](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/context-protection.md)等文档冲突，以后者为准。
 
 ## 为什么把所有功能做成可选模块
 
