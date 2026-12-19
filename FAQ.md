@@ -1,6 +1,6 @@
 # 常见问题（FAQ）
 
-> 对应 Soulheart 3.2.1（V3.2），最后核对于 2026-12-19。若本页与主仓库或某个已发布版本不一致，以[主仓库文档](https://github.com/Sleeping-EN/dsh-whale-soulheart)的对应版本为准。
+> 对应 Soulheart 3.3.0（V3.3），最后核对于 2026-12-19。若本页与主仓库或某个已发布版本不一致，以[主仓库文档](https://github.com/Sleeping-EN/dsh-whale-soulheart)的对应版本为准。
 
 ## Soulheart 到底是什么？是游戏、桌宠还是人设包？
 
@@ -10,13 +10,13 @@
 
 ## 它现在能直接安装吗？
 
-**不能。** 当前 3.2.1 是文档协议，不是可安装的 DSH 插件；npm 包只包含文档、模板与示例。执行 `npm install` 不会给 DSH 增加工具或界面。
+**可以安装第一版原型，但它不是完整插件。** 3.3.0 包含可安装的原生插件骨架与只读 Dashboard：通过 DSH 的插件管理安装本地目录，启用后侧栏会出现 Soulheart 入口。它尚未连接 `rhythm.json`，不创建定时任务，也不读取记忆；详见[原型说明](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/prototype.md)。
 
-现在的用法是：把仓库放进工作区，让 DSH 助手照文档帮你配置状态文件、提示词与专用定时任务。插件 MVP 的范围见[路线图](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/ROADMAP.md)。
+目前有两条入口：① 安装原型，查看只读 Overview 与 Modules；② 把仓库放进工作区，让 DSH 助手照文档配置状态文件、提示词与专用定时任务。原型不会替你完成第②步。完整插件 MVP 的范围见[路线图](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/ROADMAP.md)。
 
 ## 它是不是“只是提示词”？
 
-当前版本确实没有独立的插件运行时；它由**提示词、状态文件、DSH 的定时任务与可选记忆工具**共同工作。
+3.3.0 已有可安装的插件骨架与只读 Dashboard，但仍没有状态服务、心跳管理或 A–H 模块运行时。文档协议的工作方式仍由**提示词、状态文件、DSH 的定时任务与可选记忆工具**共同组成；原型目前不读写 `rhythm.json`，也不调度心跳。
 
 但这不意味着内容只是“换个说话风格”。协议明确规定了：哪些模块可选、未选模块何时不出现、`rhythm.json` 的字段、何时安静、何时记录、如何续期自己的任务，以及上下文压力达到阈值时怎样提醒和保存要点。可复现流程见[一天闭环演练](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/walkthrough.md)。
 

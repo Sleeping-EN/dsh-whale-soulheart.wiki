@@ -8,14 +8,15 @@ Soulheart（`dsh-whale-soulheart`）是面向 **DeepSeek Harness（DSH）** 中 
 
 ## 当前状态
 
-- 当前版本：**3.2.1（V3.2）**
-- 当前形态：文档协议；**尚不是可安装的 DSH 插件**
-- npm 包只包含文档、模板与示例，不能通过 `npm install` 添加 DSH 工具或界面
+- 当前版本：**3.3.0（V3.3）**
+- 当前形态：**第一版可安装的 DSH 原生插件原型**（侧栏入口与只读 Dashboard）；状态、心跳与记忆尚未接入
+- npm 包包含文档、模板、示例与插件原型；请在 DSH 的插件管理中安装本地目录
 - 下一个目标：DSH 插件 MVP（见 [路线图](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/ROADMAP.md)）
 
 ## 从这里开始
 
 - [项目 README](https://github.com/Sleeping-EN/dsh-whale-soulheart) —— 项目是什么、模块概览与快速开始
+- [插件原型说明](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/prototype.md) —— 3.3.0 原型的安装、验收与边界
 - [开始使用](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/getting-started.md) —— 环境、配置、试运行与回滚
 - [一天闭环演练](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/walkthrough.md) —— 固定输入下看状态如何流动
 - [模块清单](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/modules.md) —— 选择 A–H
