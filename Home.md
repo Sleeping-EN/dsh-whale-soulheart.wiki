@@ -8,10 +8,10 @@ Soulheart（`dsh-whale-soulheart`）是面向 **DeepSeek Harness（DSH）** 中 
 
 ## 当前状态
 
-- 当前公开发布：**3.4.0**
-- `main`：**Candidate 4.0.0**（未发布；最终发布门禁 READY，提交晟恩批准）
+- 当前公开发布：**4.0.0**（2026-12-19）
+- 正式 Release：[Soulheart v4.0.0](https://github.com/Sleeping-EN/dsh-whale-soulheart/releases/tag/v4.0.0)
 - 当前形态：DSH 原生插件与独立 Document Mode 共享协议；状态写入由用户明确确认，心跳管理仍关闭
-- 不要将 Candidate 4.0.0 称为已发布；最终验收与风险见 [Release Readiness 报告](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/candidate-4.0.0-final-release-gate.md)
+- 4.0.0 的功能边界与已知限制见 [Final Release Gate 报告](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/candidate-4.0.0-final-release-gate.md) 与正式 Release Notes；Phase 0 仍 0/4，A–H 并非全部实现，心跳管理仍只读。
 ## 从这里开始
 
 - [项目 README](https://github.com/Sleeping-EN/dsh-whale-soulheart) —— 项目是什么、模块概览与快速开始
