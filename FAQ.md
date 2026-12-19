@@ -1,6 +1,6 @@
 # 常见问题（FAQ）
 
-> 对应 Soulheart 3.2.0（V3.2），最后核对于 2026-12-19。若本页与主仓库或某个已发布版本不一致，以[主仓库文档](https://github.com/Sleeping-EN/dsh-whale-soulheart)的对应版本为准。
+> 对应 Soulheart 3.2.1（V3.2），最后核对于 2026-12-19。若本页与主仓库或某个已发布版本不一致，以[主仓库文档](https://github.com/Sleeping-EN/dsh-whale-soulheart)的对应版本为准。
 
 ## Soulheart 到底是什么？是游戏、桌宠还是人设包？
 
@@ -10,7 +10,7 @@
 
 ## 它现在能直接安装吗？
 
-**不能。** 当前 3.2.0 是文档协议，不是可安装的 DSH 插件；npm 包只包含文档、模板与示例。执行 `npm install` 不会给 DSH 增加工具或界面。
+**不能。** 当前 3.2.1 是文档协议，不是可安装的 DSH 插件；npm 包只包含文档、模板与示例。执行 `npm install` 不会给 DSH 增加工具或界面。
 
 现在的用法是：把仓库放进工作区，让 DSH 助手照文档帮你配置状态文件、提示词与专用定时任务。插件 MVP 的范围见[路线图](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/ROADMAP.md)。
 

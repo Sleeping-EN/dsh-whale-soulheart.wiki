@@ -8,7 +8,7 @@ Soulheart（`dsh-whale-soulheart`）是面向 **DeepSeek Harness（DSH）** 中 
 
 ## 当前状态
 
-- 当前版本：**3.2.0（V3.2）**
+- 当前版本：**3.2.1（V3.2）**
 - 当前形态：文档协议；**尚不是可安装的 DSH 插件**
 - npm 包只包含文档、模板与示例，不能通过 `npm install` 添加 DSH 工具或界面
 - 下一个目标：DSH 插件 MVP（见 [路线图](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/ROADMAP.md)）
