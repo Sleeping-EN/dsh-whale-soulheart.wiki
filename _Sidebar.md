@@ -3,6 +3,7 @@
 - [Home 首页](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki)
 - [FAQ 常见问题](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/FAQ)
 - [设计手记](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/Design-notes)
+- [Credits 作者与致谢](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/Credits)
 
 **项目文档**
 
