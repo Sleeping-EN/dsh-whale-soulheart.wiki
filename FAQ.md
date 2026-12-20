@@ -1,6 +1,6 @@
 # 常见问题（FAQ）
 
-> 对应 Soulheart 4.0.3，最后核对于 2026-12-20。若本页与主仓库或某个已发布版本不一致，以[主仓库文档](https://github.com/Sleeping-EN/dsh-whale-soulheart)的对应版本为准。
+> 对应 Soulheart 4.0.4，最后核对于 2026-12-21。若本页与主仓库或某个已发布版本不一致，以[主仓库文档](https://github.com/Sleeping-EN/dsh-whale-soulheart)的对应版本为准。
 
 ## Soulheart 到底是什么？是游戏、桌宠还是人设包？
 
@@ -10,11 +10,11 @@
 
 ## 它现在能直接安装吗？
 
-**可以安装当前正式版 Soulheart 4.0.3。** 通过 DSH 插件管理安装 `dsh-whale-soulheart@4.0.3`（需要 DSH 0.3.0-rc.4、Node.js ≥22；目前仅在 Windows 实测）。4.0.x 提供 DSH 原生 Plugin Mode 与独立 Document Mode：可配置数据源、预览/确认迁移、备份列表与恢复、经确认的状态写入；心跳仍只读，A–H 并非全部实现，也没有 Memory Core/Bridge 或 Agent 配置能力；4.1 尚在开发与查验阶段，尚未发布。安装入口、Quick Start 与具体边界见 [README](https://github.com/Sleeping-EN/dsh-whale-soulheart#readme)；历史 3.4.0 原型文档仅作保留，不代表当前版本。
+**可以安装当前正式版 Soulheart 4.0.4。** 通过 DSH 插件管理安装 `dsh-whale-soulheart@4.0.4`（需要 DSH 0.3.0-rc.4、Node.js ≥22；目前仅在 Windows 实测）。4.0.x 提供 DSH 原生 Plugin Mode 与独立 Document Mode：可配置数据源、预览/确认迁移、备份列表与恢复、经确认的状态写入；心跳仍只读，A–H 并非全部实现，也没有 Memory Core/Bridge 或 Agent 配置能力；4.1 尚在开发与查验阶段，尚未发布。安装入口、Quick Start 与具体边界见 [README](https://github.com/Sleeping-EN/dsh-whale-soulheart#readme)；历史 3.4.0 原型文档仅作保留，不代表当前版本。
 
 ## 它是不是“只是提示词”？
 
-4.0.3 已有双模式、共享 Schema/JSON 协议、状态读写、数据源管理、备份恢复与只读心跳查询；但 A–H 只有部分实现，心跳不管理任务，也没有完整记忆读写/注入或 Memory Core/Bridge（更广的记忆生态属于 4.2 方向）。文档协议的工作方式仍由**提示词、状态文件、DSH 的定时任务与可选记忆工具**共同组成。
+4.0.4 已有双模式、共享 Schema/JSON 协议、状态读写、数据源管理、备份恢复与只读心跳查询；但 A–H 只有部分实现，心跳不管理任务，也没有完整记忆读写/注入或 Memory Core/Bridge（更广的记忆生态属于 4.2 方向）。文档协议的工作方式仍由**提示词、状态文件、DSH 的定时任务与可选记忆工具**共同组成。
 
 但这不意味着内容只是“换个说话风格”。协议明确规定了：哪些模块可选、未选模块何时不出现、`rhythm.json` 的字段、何时安静、何时记录、如何续期自己的任务，以及上下文压力达到阈值时怎样提醒和保存要点。可复现流程见[一天闭环演练](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/walkthrough.md)。
 
