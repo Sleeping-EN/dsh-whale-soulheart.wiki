@@ -8,10 +8,11 @@ Soulheart（`dsh-whale-soulheart`）是面向 **DeepSeek Harness（DSH）** 中 
 
 ## 当前状态
 
-- 当前公开发布：**4.0.2**（2026-12-20，备份恢复安全维护；功能基线 4.0.0）
-- 正式 Release：[Soulheart v4.0.2](https://github.com/Sleeping-EN/dsh-whale-soulheart/releases/tag/v4.0.2) · npm：[dsh-whale-soulheart@4.0.2](https://www.npmjs.com/package/dsh-whale-soulheart/v/4.0.2)
+- 当前公开发布：**4.0.3**（2026-12-20，Windows CI 稳定性维护；功能基线 4.0.0）
+- 正式 Release：[Soulheart v4.0.3](https://github.com/Sleeping-EN/dsh-whale-soulheart/releases/tag/v4.0.3) · npm：[dsh-whale-soulheart@4.0.3](https://www.npmjs.com/package/dsh-whale-soulheart/v/4.0.3)
 - 当前形态：DSH 原生插件与独立 Document Mode 共享协议；状态写入由用户明确确认，心跳管理仍关闭
-- 4.0.2 是 4.0.x 的备份恢复安全维护版本（回滚、quarantine、并发保护与读回验证），功能边界与已知限制同 4.0.0；见 [4.0.2 已知限制](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/maintenance/4.0.2-known-limitations.md)、[Final Release Gate 报告](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/candidate-4.0.0-final-release-gate.md) 与正式 Release Notes。Phase 0 仍 0/4，A–H 并非全部实现，心跳管理仍只读。
+- 安装/升级：通过 DSH 插件管理安装 `dsh-whale-soulheart@4.0.3`（命令行形式类似 `dsh plugin --profile <profile> add dsh-whale-soulheart@4.0.3`，具体以所用 DSH 版本为准）；需要 DSH 0.3.0-rc.4，本版本仅在 Windows 实测。详见 [README](https://github.com/Sleeping-EN/dsh-whale-soulheart#readme)。
+- 4.0.3 是 4.0.x 的 Windows CI 稳定性维护版本（修复 Windows 下锁外 state-lock 路径解析与并发原子 rename 冲突造成的 EPERM，并补充回归测试），不含 4.1 新功能；功能边界与已知限制沿用 4.0.2/4.0.0。见 [4.0.2 已知限制](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/maintenance/4.0.2-known-limitations.md)、[Final Release Gate 报告](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/candidate-4.0.0-final-release-gate.md) 与 [v4.0.3 Release Notes](https://github.com/Sleeping-EN/dsh-whale-soulheart/releases/tag/v4.0.3)。Phase 0 仍 0/4，A–H 并非全部实现，心跳管理仍只读；v4.1 仍只是规划。
 ## 从这里开始
 
 - [项目 README](https://github.com/Sleeping-EN/dsh-whale-soulheart) —— 项目是什么、模块概览与快速开始
