@@ -1,11 +1,11 @@
 # A 作息与内部心跳用户指南
 
-> **A 模块功能于 4.2.0 正式发布（2026-12-24）。** 当前公开最新为 4.2.2（致谢版本，功能继承 4.2.0）。本页补充 A 模块配置、授权机制、静默时间与故障处理；主仓库细节见 [A 内部心跳指南](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/4.2/4.2.0-a-product-user-guide.md) 和 [4.2.0 用户指南](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/4.2/4.2.0-user-guide.md)。
+> **A 模块功能于 4.2.0 正式发布（2026-12-24）。** 当前公开最新为 4.2.3（功能继承 4.2.2，文档、视觉与维护流程更新）。本页补充 A 模块配置、授权机制、静默时间与故障处理；主仓库细节见 [A 内部心跳指南](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/4.2/4.2.0-a-product-user-guide.md) 和 [4.2.0 用户指南](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/4.2/4.2.0-user-guide.md)。
 
 ## 两层要分开：保存作息 ≠ 授权心跳
 
 - **A 作息配置**（`a-routine.json`）是独立于旧 `rhythm.json` 的配置，包含时区、常规 `sleepAt`/`wakeAt`、临时覆盖与预览周期/锚点偏好。自然语言或 Dashboard 都可预览；**确认保存**只写配置，不授予调度权限，不启用心跳。
-- **A 内部心跳**是另一项持续授权：必须由用户单独确认，绑定当前 Host 的一个会话与周期（1–1440 分钟）。保存、导入、撤销或恢复 A 配置都不会自动授权。当前公开最新为 4.2.2。
+- **A 内部心跳**是另一项持续授权：必须由用户单独确认，绑定当前 Host 的一个会话与周期（1–1440 分钟）。保存、导入、撤销或恢复 A 配置都不会自动授权。当前公开最新为 4.2.3。
 
 ## 启用路径（Dashboard）
 

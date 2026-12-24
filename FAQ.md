@@ -1,6 +1,6 @@
 # 常见问题（FAQ）
 
-> 当前核对：Soulheart 4.2.2 已正式发布（4.2.1、4.2.2 为致谢版本，功能继承 4.2.0），当前公开最新为 4.2.2；最后更新于 2026-12-24。若本页与主仓库或某个已发布版本不一致，以[主仓库文档](https://github.com/Sleeping-EN/dsh-whale-soulheart)的对应版本为准。4.2.0 的边界与本文不符的旧描述已被标记或更新。
+> 当前核对：Soulheart 4.2.3 已正式发布（首页、视觉与维护流程更新，功能继承 4.2.2；4.2.1、4.2.2 为致谢版本），当前公开最新为 4.2.3；最后更新于 2026-12-24。若本页与主仓库或某个已发布版本不一致，以[主仓库文档](https://github.com/Sleeping-EN/dsh-whale-soulheart)的对应版本为准。4.2.0 的边界与本文不符的旧描述已被标记或更新。
 
 ## Soulheart 到底是什么？是游戏、桌宠还是人设包？
 
@@ -10,7 +10,7 @@
 
 ## 它现在能直接安装吗？
 
-**当前公开最新版是 4.2.2（2026-12-24），可以安装 `dsh-whale-soulheart@4.2.2`。** 4.2.1、4.2.2 是致谢版本，功能继承 4.2.0：默认关闭的 A 独立作息配置与可选内部心跳。需要 DSH 0.3.0-rc.4 或 0.3.0-rc.5、Node.js ≥22，目前仅在 Windows 实测。4.1.1 未单独发布，其历史一致性修复随 4.2.0 交付。安装、升级与回退见 [4.2.0 安装、升级与使用](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.2.0-Install-and-Use)、[README](https://github.com/Sleeping-EN/dsh-whale-soulheart#readme) 与 [4.2.2 Release Notes](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/4.2/4.2.2-release-notes.md)。历史 3.4.0 原型文档仅作保留，不代表当前版本。
+**当前公开最新版是 4.2.3（2026-12-24），可以安装 `dsh-whale-soulheart@4.2.3`。** 4.2.3 是首页、视觉与维护流程更新，功能继承 4.2.2；4.2.1、4.2.2 为致谢版本。默认关闭的 A 独立作息配置与可选内部心跳保持不变。需要 DSH 0.3.0-rc.4 或 0.3.0-rc.5、Node.js ≥22，目前仅在 Windows 实测。4.1.1 未单独发布，其历史一致性修复随 4.2.0 交付。安装、升级与回退见 [4.2.0 安装、升级与使用](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.2.0-Install-and-Use)、[README](https://github.com/Sleeping-EN/dsh-whale-soulheart#readme) 与 [4.2.3 Release Notes](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/4.2/4.2.3-release-notes.md)。历史 3.4.0 原型文档仅作保留，不代表当前版本。
 
 ## 它是不是“只是提示词”？
 

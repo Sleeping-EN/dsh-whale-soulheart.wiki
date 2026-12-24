@@ -1,6 +1,6 @@
 # 功能状态与边界（4.2.2，功能基线 4.2.0）
 
-> 对应 4.2.2 当前正式发布（2026-12-24；功能基线 4.2.0）。本页区分**已实现**、**实验或研究原型**、**未来规划**，不把协议字段、UI 卡片或研究原型当成完整功能。主仓库依据：[A–H 模块状态](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/a-h-module-status.md)。
+> 对应 4.2.3 当前正式发布（2026-12-24；功能基线 4.2.0）。本页区分**已实现**、**实验或研究原型**、**未来规划**，不把协议字段、UI 卡片或研究原型当成完整功能。主仓库依据：[A–H 模块状态](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/a-h-module-status.md)。
 
 ## 已实现（4.2.0）
 
