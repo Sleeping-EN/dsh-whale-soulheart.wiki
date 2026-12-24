@@ -1,31 +1,43 @@
-# 功能状态与边界（4.2.2，功能基线 4.2.0）
+# 功能状态与边界（4.3.0 开发分支）
 
-> 对应 4.2.3 当前正式发布（2026-12-24；功能基线 4.2.0）。本页区分**已实现**、**实验或研究原型**、**未来规划**，不把协议字段、UI 卡片或研究原型当成完整功能。主仓库依据：[A–H 模块状态](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/a-h-module-status.md)。
+> 对应本地 **4.3.0 开发分支**（2026-12-24；公开 latest 仍为 4.2.3，4.3.0 未发布）。本页区分规划、研究、部分实现、已实现，并读出当前启用/授权/运行状态；不把协议字段、卡片或研究原型当成完整功能。主仓库依据：[A–H 模块状态](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/a-h-module-status.md)。
 
-## 已实现（4.2.0）
+<!-- soulheart:module-status:v1
+A=implemented
+B=partial
+C=implemented
+D=partial
+E=partial
+F=planned
+G=research
+H=research
+-->
 
-- **A1 作息计算与只读预览**：时区、跨日、临时覆盖、DST/ambiguous 边界、预计下一次心跳与下一清醒边界；只读，不写入、不触发。
-- **A2 独立作息配置**：`a-routine.json`、自然语言与 Dashboard 共享 preview → confirm save → readback/verify → undo；旧 `rhythm.json` 只读迁移预览；保存/撤销不授予持续授权。
-- **A3/A4 正式内部心跳（可选、默认关闭）**：用户单独确认绑定会话/周期后，用 Host plugin 的 timer 产生内部节律事件；暂停/恢复/取消；授权版本、host/config/ledger 身份、周期去重；普通 0–5000ms 宽限、重启正延迟不补发、重启对账；配置修订/会话/账本/授权异常时阻止或暂停；旧账本不能恢复已撤销授权。内部事件不发消息、不唤醒 Agent、不调模型、不创建 DSH 原生 schedule 任务。
-- **既有基础能力**：Document Mode（无需 DSH 的本地文件操作/备份恢复）、Plugin Mode 的 Dashboard 数据源/计划历史/受控写入等；4.1.1 的历史一致性等修复随 4.2.0 交付（4.1.1 未单独发布）。
+## 统一能力阶段
 
-## 实验性或研究原型（不随 4.2.0 作为可用功能）
+- **规划**：方向或边界已确定，尚无运行能力。
+- **研究**：有研究问题、原型或设计预研；不代表随包可用。
+- **部分实现**：部分能力或共享状态字段可用，职责尚未完整实现。
+- **已实现**：当前定义下可验证的实现与入口；不等于长期愿景完成，也不等于已发布或已授权。
 
-- **H-0/H-1**：记忆管理与长期理解的独立研究原型；有独立原型证据，但不随 4.2.0 发布，不接真实记忆，也不是本版本功能承诺。研究方向保持既有决定，不因本版本改变。
-- **H 的自主记忆**：本周期仅前期研究，不交付可用 Memory Core/Bridge；没有记忆读写、注入或长期记忆运行时。旧 `dsh-memory-engine` 依赖表述已在 4.1.1 修复线移除（`requiresMemory` 仅为旧清单兼容）。
-- **A3 隔离/合成 harness 与 A4 live 验证工具**：用于开发与证据的隔离环境，不是用户可用功能；不要把 `simulated-sink` 计数当成消息送达。
+实现状态来自 `protocol/modules.json`。启用状态、授权状态、运行状态分别在 Dashboard 展示，读不到时显示未知，不推断为未启用，也不会自动启用或扩大权限。
 
-## 未来规划（未实现、未启动）
+## A–H 模块（4.3 开发）
 
-- **4.3 规划**：后续独立阶段，尚未启动功能开发；C 心情是待定方向候选，不是 4.2.0 功能。不预先把 4.3 写成已实现。
-- **G 主动沟通**：只有既有职责边界，A 心跳不代发主动消息；没有自动主动沟通上线。
-- **C 心情、F 日记、H-2 等**：4.2.0 不新增；旧协议/Schema 字段存在不等于有自动记录、诊断、记忆联动或新模块能力。
+- **A 作息与心跳 — 已实现**：独立 `a-routine.json` 预览/确认保存/撤销；可选内部心跳默认关闭、单独授权并绑定宿主会话；读取 Host 的真实授权与运行状态，不发消息、不调模型、不创建 DSH 原生 schedule 任务。
+- **B 梦与睡眠 — 部分实现**：共享字段 `dream` / `sleep_quality` 可记录；无睡眠监测或自动做梦。
+- **C 心情 — 已实现（4.3 开发分支）**：用户自述与 Agent 自身模拟状态各自独立账本；有来源、修正、撤销、对比与恢复；Agent 动态默认关闭、由自己的事件/设置/时间解释并可重置。旧 `rhythm.json.mood` 只读标“主体未确认”；深度联动未接入，不自动推断用户情绪，不接 H/G/F。
+- **D 小日子与日常计划 — 部分实现**：共享计划字段与既有受控编辑/撤销；无自动计划或提醒。
+- **E 纪念日 — 部分实现**：`dates` 共享字段与校验展示；无自动提醒或调度。
+- **F 日记 — 规划**：有原文/修订/授权读取方向；无日记运行时，只有兼容字段 `diary_last`。
+- **G 主动沟通 — 研究**：只做候选来源、静默、去重、授权与回执预研；无主动消息，A 心跳和 C 都不触发。
+- **H 记忆与长期理解 — 研究**：不接真实记忆、不注入；H-0/H-1 是包外研究原型。
 
-## 权限与数据边界
+## 状态读取规则
 
-- 写入/授权必须由用户明确确认；Agent 变更须 Host 审批。A 心跳单独确认并绑定会话/周期；取消先撤权再清 timer。
-- 一份配置最多一条活动策略；配置变更会使旧授权暂停/需重新确认；Host 仍有授权但账本缺失时会显示需要处理，不能直接重新授权。
-- 数据在本地：旧 `rhythm.json`、独立 `a-routine.json`、计划历史、heartbeat 账本与 Host context。不要发布真实作息/日记/会话内容。
-- 4.2.0 只是 A 产品化与既有修复；没有修改 H 的方向、A–H 职责或 4.3 范围。
+- 实现阶段：来自统一 manifest；Dashboard、README、本 Wiki 页与 [模块状态文档](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/a-h-module-status.md) 必须一致。
+- 启用：没有统一模块级开关；显示“未提供模块级开关”或“未知”，不可误报为未启用。C 的 Agent 自身动态开关单独读取（默认关闭）。
+- 授权：只读 Host 真实状态；C 为逐次确认，无长期授权；其他模块不适用。
+- 运行：A 读取 Host `heartbeatRuntime.phase`，C 读取本地账本状态；不适用或未知不冒充“关闭”。
 
-相关：[4.2.0 安装、升级与使用](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.2.0-Install-and-Use) · [A 作息与内部心跳](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/A-Routine-Heartbeat) · [4.2.0 Release Notes](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/4.2/4.2.0-release-notes.md)
+权限与数据边界：所有写入需明确确认；Agent 操作须 Host 审批；不扩大授权，不自动启用模块。用户数据只保存在本地，不把真实状态、会话或记忆贴入公开页面。
