@@ -1,13 +1,13 @@
-# 功能状态与边界（4.2.0 候选）
+# 功能状态与边界（4.2.0）
 
-> 对应 4.2.0 发布候选（未公开发布；公开 latest 仍为 4.1.0）。本页区分**已实现/候选范围**、**实验或研究原型**、**未来规划**，不把协议字段、UI 卡片或研究原型当成完整功能。主仓库依据：[A–H 模块状态](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/a-h-module-status.md)。
+> 对应 4.2.0 正式发布（2026-12-24；公开 latest 为 4.2.0）。本页区分**已实现**、**实验或研究原型**、**未来规划**，不把协议字段、UI 卡片或研究原型当成完整功能。主仓库依据：[A–H 模块状态](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/a-h-module-status.md)。
 
-## 已实现（4.2.0 候选范围）
+## 已实现（4.2.0）
 
 - **A1 作息计算与只读预览**：时区、跨日、临时覆盖、DST/ambiguous 边界、预计下一次心跳与下一清醒边界；只读，不写入、不触发。
 - **A2 独立作息配置**：`a-routine.json`、自然语言与 Dashboard 共享 preview → confirm save → readback/verify → undo；旧 `rhythm.json` 只读迁移预览；保存/撤销不授予持续授权。
 - **A3/A4 正式内部心跳（可选、默认关闭）**：用户单独确认绑定会话/周期后，用 Host plugin 的 timer 产生内部节律事件；暂停/恢复/取消；授权版本、host/config/ledger 身份、周期去重；普通 0–5000ms 宽限、重启正延迟不补发、重启对账；配置修订/会话/账本/授权异常时阻止或暂停；旧账本不能恢复已撤销授权。内部事件不发消息、不唤醒 Agent、不调模型、不创建 DSH 原生 schedule 任务。
-- **既有基础能力**：Document Mode（无需 DSH 的本地文件操作/备份恢复）、Plugin Mode 的 Dashboard 数据源/计划历史/受控写入等；4.1.1 的历史一致性等修复随候选交付（4.1.1 未单独发布）。
+- **既有基础能力**：Document Mode（无需 DSH 的本地文件操作/备份恢复）、Plugin Mode 的 Dashboard 数据源/计划历史/受控写入等；4.1.1 的历史一致性等修复随 4.2.0 交付（4.1.1 未单独发布）。
 
 ## 实验性或研究原型（不随 4.2.0 作为可用功能）
 

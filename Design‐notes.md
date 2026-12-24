@@ -2,7 +2,7 @@
 
 > 这份手记解释 Soulheart 3.4.0 文档协议背后的取舍，不是规范本身。若与主仓库的[模块清单](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/modules.md)、[上下文保护](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/context-protection.md)等文档冲突，以后者为准。
 
-> **历史说明（2026-12-24）**：本文主体保留早期文档协议的设计思路，不是 4.2.0 当前操作指南。当前 4.2.0 候选已交付 A 独立作息配置与**默认关闭的正式 A 内部心跳**：它使用 Host 插件自己的 timer、必须由用户单独确认，不发消息、不唤醒 Agent、不调用模型、不创建 DSH 原生 schedule 任务；旧文“由提示词自己续期”仅描述早期文档版，不是 4.2 的正式机制。4.2 没有 `dsh-memory-engine` 依赖或记忆运行时，后续 H 仍按既定研究方向独立推进。当前范围见 [功能状态与边界](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/Scope-and-Status) 与 [A 作息与内部心跳](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/A-Routine-Heartbeat)。
+> **历史说明（2026-12-24）**：本文主体保留早期文档协议的设计思路，不是 4.2.0 当前操作指南。4.2.0 已正式发布，交付 A 独立作息配置与**默认关闭的正式 A 内部心跳**：它使用 Host 插件自己的 timer、必须由用户单独确认，不发消息、不唤醒 Agent、不调用模型、不创建 DSH 原生 schedule 任务；旧文“由提示词自己续期”仅描述早期文档版，不是 4.2 的正式机制。4.2 没有 `dsh-memory-engine` 依赖或记忆运行时，后续 H 仍按既定研究方向独立推进。当前范围见 [功能状态与边界](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/Scope-and-Status) 与 [A 作息与内部心跳](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/A-Routine-Heartbeat)。
 
 ## 为什么把所有功能做成可选模块
 

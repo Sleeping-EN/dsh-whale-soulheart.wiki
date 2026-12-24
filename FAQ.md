@@ -1,6 +1,6 @@
 # 常见问题（FAQ）
 
-> 当前核对：Soulheart 4.2.0 发布候选（未公开），公开最新仍为 4.1.0；最后更新于 2026-12-24。若本页与主仓库或某个已发布版本不一致，以[主仓库文档](https://github.com/Sleeping-EN/dsh-whale-soulheart)的对应版本为准。4.2.0 的边界与本文不符的旧描述已被标记或更新。
+> 当前核对：Soulheart 4.2.0 已正式发布，当前公开最新为 4.2.0；最后更新于 2026-12-24。若本页与主仓库或某个已发布版本不一致，以[主仓库文档](https://github.com/Sleeping-EN/dsh-whale-soulheart)的对应版本为准。4.2.0 的边界与本文不符的旧描述已被标记或更新。
 
 ## Soulheart 到底是什么？是游戏、桌宠还是人设包？
 
@@ -10,13 +10,13 @@
 
 ## 它现在能直接安装吗？
 
-**当前公开最新版是 4.1.0（2026-12-21），可以安装 `dsh-whale-soulheart@4.1.0`。** 需要 DSH 0.3.0-rc.4、Node.js ≥22，目前仅在 Windows 实测。**4.2.0 仍是发布候选，尚未出现在 npm / GitHub Release / tag**；它增加默认关闭的 A 独立作息配置与可选内部心跳，需在 DSH 0.3.0-rc.4 或 rc.5 上通过候选 tarball 安装。4.1.1 未单独发布，其历史一致性修复随 4.2.0 交付。安装、升级与回退见 [4.2.0 安装、升级与使用](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.2.0-Install-and-Use)、[README](https://github.com/Sleeping-EN/dsh-whale-soulheart#readme) 与 [4.2.0 Release Notes](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/4.2/4.2.0-release-notes.md)。历史 3.4.0 原型文档仅作保留，不代表当前版本。
+**当前公开最新版是 4.2.0（2026-12-24），可以安装 `dsh-whale-soulheart@4.2.0`。** 需要 DSH 0.3.0-rc.4 或 0.3.0-rc.5、Node.js ≥22，目前仅在 Windows 实测。它增加默认关闭的 A 独立作息配置与可选内部心跳；4.1.1 未单独发布，其历史一致性修复随 4.2.0 交付。安装、升级与回退见 [4.2.0 安装、升级与使用](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.2.0-Install-and-Use)、[README](https://github.com/Sleeping-EN/dsh-whale-soulheart#readme) 与 [4.2.0 Release Notes](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/4.2/4.2.0-release-notes.md)。历史 3.4.0 原型文档仅作保留，不代表当前版本。
 
 ## 它是不是“只是提示词”？
 
-4.2.0 候选提供双模式、共享 Schema/JSON 协议、状态读写、数据源管理、备份恢复、A 独立作息配置（预览/确认保存/撤销）与默认关闭的**可选 A 内部心跳**。内部心跳由 Host 插件自己的 timer 驱动、需用户单独确认，不调用模型、不发消息、不创建 DSH 原生 schedule 任务；A–H 其它模块并未因此全部实现，也没有完整记忆读写/注入或 Memory Core/Bridge。旧版“提示词自行续期 / 定时任务触发心跳”的说明只属于早期文档协议，不代表 4.2 内部心跳。
+4.2.0 提供双模式、共享 Schema/JSON 协议、状态读写、数据源管理、备份恢复、A 独立作息配置（预览/确认保存/撤销）与默认关闭的**可选 A 内部心跳**。内部心跳由 Host 插件自己的 timer 驱动、需用户单独确认，不调用模型、不发消息、不创建 DSH 原生 schedule 任务；A–H 其它模块并未因此全部实现，也没有完整记忆读写/注入或 Memory Core/Bridge。旧版“提示词自行续期 / 定时任务触发心跳”的说明只属于早期文档协议，不代表 4.2 内部心跳。
 
-但这不意味着内容只是“换个说话风格”。协议规定了哪些模块可选、未选模块何时不出现、`rhythm.json` 的字段、何时安静、何时记录，以及上下文压力达到阈值时怎样提醒和保存要点。旧文档协议里的提示词续期任务只作历史说明；4.2.0 候选的正式 A 内部心跳改用 Host 插件 timer，并由用户单独授权。可复现流程见[一天闭环演练](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/walkthrough.md)。
+但这不意味着内容只是“换个说话风格”。协议规定了哪些模块可选、未选模块何时不出现、`rhythm.json` 的字段、何时安静、何时记录，以及上下文压力达到阈值时怎样提醒和保存要点。旧文档协议里的提示词续期任务只作历史说明；4.2.0 的正式 A 内部心跳改用 Host 插件 timer，并由用户单独授权。可复现流程见[一天闭环演练](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/walkthrough.md)。
 
 ## AI 真的有情绪吗？
 
@@ -41,7 +41,7 @@ Soulheart 不回答“机器是否拥有主观体验”这个哲学问题，也�
 
 - **DSH**：当前必需。
 - **DSH 插件模式**：需要 DSH，并把 Soulheart 作为插件安装；Document Mode 不需要 DSH 插件。
-- **A 内部心跳**：4.2.0 候选由 Host 插件 timer 提供；**不依赖也不创建 `schedule_create`/`schedule_edit` 原生任务**。没有 timer 时只显示不可运行/暂停，配置仍可管理。
+- **A 内部心跳**：4.2.0 由 Host 插件 timer 提供；**不依赖也不创建 `schedule_create`/`schedule_edit` 原生任务**。没有 timer 时只显示不可运行/暂停，配置仍可管理。
 - **`dsh-memory-engine`**：不是 Soulheart 依赖。4.1.1 修复线已移除该旧依赖表述；本版本没有记忆运行时、F 日记自动写入或 H 记忆联动。
 - **外部消息通道**：可选，与 A 内部心跳无关；A 心跳不发送消息。
 
