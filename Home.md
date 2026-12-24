@@ -8,11 +8,11 @@ Soulheart（`dsh-whale-soulheart`）是面向 **DeepSeek Harness（DSH）** 中 
 
 ## 当前状态
 
-- **公开最新正式版：4.2.1**（2026-12-24）— [GitHub Release](https://github.com/Sleeping-EN/dsh-whale-soulheart/releases/tag/v4.2.1) · [npm](https://www.npmjs.com/package/dsh-whale-soulheart/v/4.2.1)。当前 npm `latest` 为 4.2.1。4.2.1 为致谢版本，功能继承 4.2.0。
-- 上一正式版 4.2.0（2026-12-24）。**4.1.1 未单独发布**；历史一致性等修复随 4.2.0 一并交付。
-- 4.2.1 的细节见主仓库 [4.2.1 Release Notes](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/4.2/4.2.1-release-notes.md)；4.2.0 的功能与用户指南见 [4.2.0 Release Notes](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/4.2/4.2.0-release-notes.md) 和 [用户指南](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/4.2/4.2.0-user-guide.md)。
+- **公开最新正式版：4.2.2**（2026-12-24）— [GitHub Release](https://github.com/Sleeping-EN/dsh-whale-soulheart/releases/tag/v4.2.2) · [npm](https://www.npmjs.com/package/dsh-whale-soulheart/v/4.2.2)。当前 npm `latest` 为 4.2.2。4.2.2 为致谢版本，功能继承 4.2.0。
+- 上一正式版 4.2.1（2026-12-24，致谢 Ethostella 与 Ethos）；更早正式版 4.2.0（2026-12-24）。**4.1.1 未单独发布**；历史一致性等修复随 4.2.0 一并交付。
+- 4.2.2 的细节见主仓库 [4.2.2 Release Notes](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/4.2/4.2.2-release-notes.md)；4.2.1 致谢见 [4.2.1 Release Notes](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/4.2/4.2.1-release-notes.md)；4.2.0 的功能与用户指南见 [4.2.0 Release Notes](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/4.2/4.2.0-release-notes.md) 和 [用户指南](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/4.2/4.2.0-user-guide.md)。
 
-### 4.2.0 速览（4.2.1 继承）
+### 4.2.0 速览（4.2.1、4.2.2 继承）
 
 - **A 独立作息配置**：在“作息”页或对话里预览时区、跨日睡眠/清醒窗口、临时覆盖与预计下一次心跳；确认后才保存 `a-routine.json`，不修改旧 `rhythm.json`。
 - **可选 A 内部心跳（默认关闭）**：用户单独确认并绑定宿主会话/周期后，才用 DSH Host timer 产生内部节律事件；可暂停/恢复/取消。它不发消息、不唤醒 Agent、不调用模型、不创建原生 DSH schedule 任务。
