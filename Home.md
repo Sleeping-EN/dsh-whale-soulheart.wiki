@@ -10,6 +10,7 @@ Soulheart（`dsh-whale-soulheart`）是面向 **DeepSeek Harness（DSH）** 中 
 
 - **公开最新正式版：4.3.0**（2026-12-24）— [GitHub Release](https://github.com/Sleeping-EN/dsh-whale-soulheart/releases/tag/v4.3.0) · [npm](https://www.npmjs.com/package/dsh-whale-soulheart/v/4.3.0)。当前 npm `latest` 为 4.3.0。4.3.0 为 C 双主体基础心情、A–H 模块状态修正及元数据/视觉更新；功能基线承接 4.2.3。
 - 4.3.0 的细节见 [4.3.0 Release Notes](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.3.0-Release-Notes) · [主仓库 4.3.0 Release Notes](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/4.3/4.3.0-release-notes.md)。
+- **当前候选：4.3.1 文档与版本一致性修复（尚未发布）** — [4.3.1 用户指南](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.3.1-User-Guide) · [4.3.1 Release Notes](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.3.1-Release-Notes)。公开 latest 仍为 4.3.0。
 - 上一正式版 4.2.3（2026-12-24，首页、视觉与维护流程更新）；更早正式版 4.2.2（2026-12-24，致谢海星与小汐）、4.2.1（2026-12-24，致谢 Ethostella 与 Ethos）、4.2.0（2026-12-24）。**4.1.1 未单独发布**；历史一致性等修复随 4.2.0 一并交付。
 - 4.2.3 的细节见 [4.2.3 Release Notes](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/4.2/4.2.3-release-notes.md) 与 [新 README](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/README.md)；4.2.2 致谢见 [4.2.2 Release Notes](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/4.2/4.2.2-release-notes.md) 与 [Credits](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/Credits)；4.2.1 见 [4.2.1 Release Notes](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/4.2/4.2.1-release-notes.md)；4.2.0 的功能与用户指南见 [4.2.0 Release Notes](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/4.2/4.2.0-release-notes.md) 和 [用户指南](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/4.2/4.2.0-user-guide.md)。README 的长期结构见 [README 维护规范](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/maintenance/readme-style.md)。
 
@@ -17,16 +18,17 @@ Soulheart（`dsh-whale-soulheart`）是面向 **DeepSeek Harness（DSH）** 中 
 
 - **A 独立作息配置**：在“作息”页或对话里预览时区、跨日睡眠/清醒窗口、临时覆盖与预计下一次心跳；确认后才保存 `a-routine.json`，不修改旧 `rhythm.json`。
 - **可选 A 内部心跳（默认关闭）**：用户单独确认并绑定宿主会话/周期后，才用 DSH Host timer 产生内部节律事件；可暂停/恢复/取消。它不发消息、不唤醒 Agent、不调用模型、不创建原生 DSH schedule 任务。
-- 详细安装、升级、回退与边界：[4.2.0 安装、升级与使用](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.2.0-Install-and-Use) · [A 作息与内部心跳](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/A-Routine-Heartbeat) · [功能状态与边界](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/Scope-and-Status)。
+- 详细安装、升级、回退与边界：[4.3.1 用户指南](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.3.1-User-Guide) · [A 作息与内部心跳](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/A-Routine-Heartbeat) · [功能状态与边界](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/Scope-and-Status)。
 
 ## 从这里开始
 
 - [项目 README](https://github.com/Sleeping-EN/dsh-whale-soulheart) —— 项目是什么、模块概览与快速开始
-- [4.2.0 安装、升级与使用](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.2.0-Install-and-Use) —— 安装、从 4.1.0 升级、数据位置与回退
+- [4.3.1 用户指南](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.3.1-User-Guide) —— 安装、升级、回退、A 作息、C 双主体心情与权限
 - [A 作息与内部心跳用户指南](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/A-Routine-Heartbeat) —— 配置、预览、单独授权、静默时间、暂停/恢复/取消与故障处理
+- [4.3.1 Release Notes（Wiki）](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.3.1-Release-Notes) —— 文档与版本一致性候选的范围和验证
 - [4.3.0 Release Notes（Wiki）](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.3.0-Release-Notes) —— C 双主体心情、确认与删除备份边界、升级与回退
 - [功能状态与边界](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/Scope-and-Status) —— 已实现、实验性/研究、未来规划
-- [README 的 4.2.0 Release Notes](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/4.2/4.2.0-release-notes.md)
+- [README 的 4.2.0 Release Notes（历史）](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/4.2/4.2.0-release-notes.md)
 - [开始使用（历史文档）](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/getting-started.md) · [一天闭环演练](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/walkthrough.md) · [路线图](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/ROADMAP.md)
 - [模块清单](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/modules.md) · [English README](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/README.en.md)
 
