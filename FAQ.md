@@ -1,6 +1,6 @@
 # 常见问题（FAQ）
 
-> 当前核对：Soulheart 4.3.0 是公开最新正式版（2026-12-24 发布；C 双主体基础心情、A–H 模块状态修正及元数据/视觉更新）。**4.3.1 文档与版本一致性修复处于候选阶段，尚未发布**；公开 latest 仍为 4.3.0。最后更新于 2026-12-24。若本页与主仓库或某个已发布版本不一致，以[主仓库文档](https://github.com/Sleeping-EN/dsh-whale-soulheart)的对应版本为准。4.2.0 的边界与本文不符的旧描述已被标记或更新。
+> 当前核对：Soulheart 4.3.1 是公开最新正式版（2026-12-24 发布；文档与版本一致性修复，功能基线继承 4.3.0）。最后更新于 2026-12-24。若本页与主仓库或某个已发布版本不一致，以[主仓库文档](https://github.com/Sleeping-EN/dsh-whale-soulheart)的对应版本为准。4.2.0 的边界与本文不符的旧描述已被标记或更新。
 
 ## Soulheart 到底是什么？是游戏、桌宠还是人设包？
 
@@ -10,11 +10,11 @@
 
 ## 它现在能直接安装吗？
 
-**当前公开最新版是 4.3.0（2026-12-24），可以安装 `dsh-whale-soulheart@4.3.0`。** 4.3.0 新增 C 双主体基础心情，并同步 A–H 模块状态与插件元数据/详情；A 独立作息配置与默认关闭的可选内部心跳沿用 4.2.0。需要 DSH 0.3.0-rc.4 或 0.3.0-rc.5、Node.js ≥22，目前仅在 Windows 实测。4.3.1 还是文档与版本一致性候选，尚未发布，暂不可从 npm 安装。当前流程见 [4.3.1 用户指南（候选，流程同样适用于 4.3.0）](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.3.1-User-Guide)、[README](https://github.com/Sleeping-EN/dsh-whale-soulheart#readme) 与 [4.3.0 Release Notes](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/4.3/4.3.0-release-notes.md)。历史 3.4.0 原型文档仅作保留，不代表当前版本。
+**当前公开最新版是 4.3.1（2026-12-24），可以安装 `dsh-whale-soulheart@4.3.1`。** 4.3.1 是文档与版本一致性修复，功能基线继承 4.3.0（C 双主体基础心情、A–H 模块状态与插件元数据/详情；A 独立作息配置与默认关闭的可选内部心跳沿用 4.2.0）。需要 DSH 0.3.0-rc.4 或 0.3.0-rc.5、Node.js ≥22，目前仅在 Windows 实测。当前安装、升级与回退见 [4.3.1 用户指南](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.3.1-User-Guide)、[README](https://github.com/Sleeping-EN/dsh-whale-soulheart#readme) 与 [4.3.1 Release Notes](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.3.1-Release-Notes)。历史 3.4.0 原型文档仅作保留，不代表当前版本。
 
 ## 4.3.1 是什么？
 
-4.3.1 是文档与版本一致性专项修复候选，**尚未发布**：补齐当前中英用户指南、C 心情实机展示、Wiki 导航、Dashboard/插件元数据/本地化文案，并修复把 4.2.0 用户指南硬编码为当前入口的检查。它不新增业务功能、不改变 A–H 架构或数据格式。当前公开 latest 仍为 4.3.0。详见 [4.3.1 用户指南](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.3.1-User-Guide) 与 [4.3.1 Release Notes](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.3.1-Release-Notes)。
+4.3.1 是已正式发布的文档与版本一致性专项修复：补齐当前中英用户指南、C 心情实机展示、Wiki 导航、Dashboard/插件元数据/本地化文案，并修复把 4.2.0 用户指南硬编码为当前入口的检查。它不新增业务功能、不改变 A–H 架构或数据格式；功能基线继承 4.3.0。详见 [4.3.1 用户指南](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.3.1-User-Guide) 与 [4.3.1 Release Notes](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.3.1-Release-Notes)。
 
 ## 4.3.0 的心情是什么？
 
