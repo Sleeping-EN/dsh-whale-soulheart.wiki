@@ -8,9 +8,9 @@ Soulheart（`dsh-whale-soulheart`）是面向 **DeepSeek Harness（DSH）** 中 
 
 ## 当前状态
 
-- **公开最新正式版：4.2.3**（2026-12-24）— [GitHub Release](https://github.com/Sleeping-EN/dsh-whale-soulheart/releases/tag/v4.2.3) · [npm](https://www.npmjs.com/package/dsh-whale-soulheart/v/4.2.3)。当前 npm `latest` 为 4.2.3。4.2.3 为首页、视觉与维护流程更新，功能继承 4.2.2。
-- **当前正式候选：4.3.0（尚未发布）** — [4.3.0 候选说明](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.3.0-Release-Notes) · [主仓库 4.3.0 Release Notes](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/4.3/4.3.0-release-notes.md)。C 双主体基础心情、A–H 模块状态修正与元数据/视觉修复；公开 latest 仍为 4.2.3。
-- 上一正式版 4.2.2（2026-12-24，致谢海星与小汐）；更早正式版 4.2.1（2026-12-24，致谢 Ethostella 与 Ethos）、4.2.0（2026-12-24）。**4.1.1 未单独发布**；历史一致性等修复随 4.2.0 一并交付。
+- **公开最新正式版：4.3.0**（2026-12-24）— [GitHub Release](https://github.com/Sleeping-EN/dsh-whale-soulheart/releases/tag/v4.3.0) · [npm](https://www.npmjs.com/package/dsh-whale-soulheart/v/4.3.0)。当前 npm `latest` 为 4.3.0。4.3.0 为 C 双主体基础心情、A–H 模块状态修正及元数据/视觉更新；功能基线承接 4.2.3。
+- 4.3.0 的细节见 [4.3.0 Release Notes](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.3.0-Release-Notes) · [主仓库 4.3.0 Release Notes](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/4.3/4.3.0-release-notes.md)。
+- 上一正式版 4.2.3（2026-12-24，首页、视觉与维护流程更新）；更早正式版 4.2.2（2026-12-24，致谢海星与小汐）、4.2.1（2026-12-24，致谢 Ethostella 与 Ethos）、4.2.0（2026-12-24）。**4.1.1 未单独发布**；历史一致性等修复随 4.2.0 一并交付。
 - 4.2.3 的细节见 [4.2.3 Release Notes](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/4.2/4.2.3-release-notes.md) 与 [新 README](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/README.md)；4.2.2 致谢见 [4.2.2 Release Notes](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/4.2/4.2.2-release-notes.md) 与 [Credits](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/Credits)；4.2.1 见 [4.2.1 Release Notes](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/4.2/4.2.1-release-notes.md)；4.2.0 的功能与用户指南见 [4.2.0 Release Notes](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/4.2/4.2.0-release-notes.md) 和 [用户指南](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/4.2/4.2.0-user-guide.md)。README 的长期结构见 [README 维护规范](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/maintenance/readme-style.md)。
 
 ### 4.2.0 速览（4.2.1 至 4.2.3 继承）
@@ -24,7 +24,7 @@ Soulheart（`dsh-whale-soulheart`）是面向 **DeepSeek Harness（DSH）** 中 
 - [项目 README](https://github.com/Sleeping-EN/dsh-whale-soulheart) —— 项目是什么、模块概览与快速开始
 - [4.2.0 安装、升级与使用](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.2.0-Install-and-Use) —— 安装、从 4.1.0 升级、数据位置与回退
 - [A 作息与内部心跳用户指南](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/A-Routine-Heartbeat) —— 配置、预览、单独授权、静默时间、暂停/恢复/取消与故障处理
-- [4.3.0 正式候选说明](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.3.0-Release-Notes) —— C 双主体心情、确认与删除备份边界、升级与回退
+- [4.3.0 Release Notes（Wiki）](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.3.0-Release-Notes) —— C 双主体心情、确认与删除备份边界、升级与回退
 - [功能状态与边界](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/Scope-and-Status) —— 已实现、实验性/研究、未来规划
 - [README 的 4.2.0 Release Notes](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/4.2/4.2.0-release-notes.md)
 - [开始使用（历史文档）](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/getting-started.md) · [一天闭环演练](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/walkthrough.md) · [路线图](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/ROADMAP.md)
