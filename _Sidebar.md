@@ -5,11 +5,15 @@
 - [设计手记](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/Design-notes)
 - [Credits 作者与致谢](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/Credits)
 
-**4.2.3 当前发布（2026-12-24）**
+**4.3.0 正式候选（尚未发布）**
+
+- [4.3.0 候选说明](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.3.0-Release-Notes)
+- [功能状态与边界](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/Scope-and-Status)
+
+**4.2.3 当前公开正式版**
 
 - [4.2.0 安装、升级与使用](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.2.0-Install-and-Use)
 - [A 作息与内部心跳](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/A-Routine-Heartbeat)
-- [功能状态与边界](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/Scope-and-Status)
 
 **项目文档**
 
