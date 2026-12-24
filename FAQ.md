@@ -1,6 +1,6 @@
 # 常见问题（FAQ）
 
-> 对应 Soulheart 4.0.5，最后核对于 2026-12-21。若本页与主仓库或某个已发布版本不一致，以[主仓库文档](https://github.com/Sleeping-EN/dsh-whale-soulheart)的对应版本为准。
+> 当前核对：Soulheart 4.2.0 发布候选（未公开），公开最新仍为 4.1.0；最后更新于 2026-12-24。若本页与主仓库或某个已发布版本不一致，以[主仓库文档](https://github.com/Sleeping-EN/dsh-whale-soulheart)的对应版本为准。4.2.0 的边界与本文不符的旧描述已被标记或更新。
 
 ## Soulheart 到底是什么？是游戏、桌宠还是人设包？
 
@@ -10,13 +10,13 @@
 
 ## 它现在能直接安装吗？
 
-**可以安装当前正式版 Soulheart 4.0.5。** 通过 DSH 插件管理安装 `dsh-whale-soulheart@4.0.5`（需要 DSH 0.3.0-rc.4、Node.js ≥22；目前仅在 Windows 实测）。4.0.x 提供 DSH 原生 Plugin Mode 与独立 Document Mode：可配置数据源、预览/确认迁移、备份列表与恢复、经确认的状态写入；心跳仍只读，A–H 并非全部实现，也没有 Memory Core/Bridge 或 Agent 配置能力；4.1 尚在开发与查验阶段，尚未发布。安装入口、Quick Start 与具体边界见 [README](https://github.com/Sleeping-EN/dsh-whale-soulheart#readme)；历史 3.4.0 原型文档仅作保留，不代表当前版本。
+**当前公开最新版是 4.1.0（2026-12-21），可以安装 `dsh-whale-soulheart@4.1.0`。** 需要 DSH 0.3.0-rc.4、Node.js ≥22，目前仅在 Windows 实测。**4.2.0 仍是发布候选，尚未出现在 npm / GitHub Release / tag**；它增加默认关闭的 A 独立作息配置与可选内部心跳，需在 DSH 0.3.0-rc.4 或 rc.5 上通过候选 tarball 安装。4.1.1 未单独发布，其历史一致性修复随 4.2.0 交付。安装、升级与回退见 [4.2.0 安装、升级与使用](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.2.0-Install-and-Use)、[README](https://github.com/Sleeping-EN/dsh-whale-soulheart#readme) 与 [4.2.0 Release Notes](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/4.2/4.2.0-release-notes.md)。历史 3.4.0 原型文档仅作保留，不代表当前版本。
 
 ## 它是不是“只是提示词”？
 
-4.0.5 已有双模式、共享 Schema/JSON 协议、状态读写、数据源管理、备份恢复与只读心跳查询；但 A–H 只有部分实现，心跳不管理任务，也没有完整记忆读写/注入或 Memory Core/Bridge（更广的记忆生态属于 4.2 方向）。文档协议的工作方式仍由**提示词、状态文件、DSH 的定时任务与可选记忆工具**共同组成。
+4.2.0 候选提供双模式、共享 Schema/JSON 协议、状态读写、数据源管理、备份恢复、A 独立作息配置（预览/确认保存/撤销）与默认关闭的**可选 A 内部心跳**。内部心跳由 Host 插件自己的 timer 驱动、需用户单独确认，不调用模型、不发消息、不创建 DSH 原生 schedule 任务；A–H 其它模块并未因此全部实现，也没有完整记忆读写/注入或 Memory Core/Bridge。旧版“提示词自行续期 / 定时任务触发心跳”的说明只属于早期文档协议，不代表 4.2 内部心跳。
 
-但这不意味着内容只是“换个说话风格”。协议明确规定了：哪些模块可选、未选模块何时不出现、`rhythm.json` 的字段、何时安静、何时记录、如何续期自己的任务，以及上下文压力达到阈值时怎样提醒和保存要点。可复现流程见[一天闭环演练](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/walkthrough.md)。
+但这不意味着内容只是“换个说话风格”。协议规定了哪些模块可选、未选模块何时不出现、`rhythm.json` 的字段、何时安静、何时记录，以及上下文压力达到阈值时怎样提醒和保存要点。旧文档协议里的提示词续期任务只作历史说明；4.2.0 候选的正式 A 内部心跳改用 Host 插件 timer，并由用户单独授权。可复现流程见[一天闭环演练](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/walkthrough.md)。
 
 ## AI 真的有情绪吗？
 
@@ -33,22 +33,21 @@ Soulheart 不回答“机器是否拥有主观体验”这个哲学问题，也�
 它们都是可选的，不想要就不要选。
 
 - **梦（B）**：给睡眠时段留下一段可回顾的叙事，让人物的“今天”与“昨夜”产生联系。它不是科学意义上的睡眠研究，也不是意识证据。
-- **日记（F）**：把当天的经历与感受写成连续性记录，便于之后回顾；它需要记忆工具 `memory_save`。
+- **日记（F）**：旧文档把日记作为连续性记录选项；旧日记得以 `memory_save` 写出的说法已随 4.1.1 修复线移除，4.2 没有日记自动写入，也没有记忆运行时。
 
 如果只想保留作息与主动沟通，选 A 及需要的 G 即可。
 
 ## 必须安装哪些东西？
 
 - **DSH**：当前必需。
-- **`schedule_create` / `schedule_edit`**：心跳功能必需；缺失时只能手动运行提示词。
-- **`dsh-memory-engine`**：只有 F（日记）与 H（记忆联动）需要；它是独立的第三方插件，不是 Soulheart 自带。
-- **外部消息通道**：可选。没有 QQ 等通道时，仍可在 DSH 会话内使用。
-
-未安装 `dsh-memory-engine` 时，不要把 `memory_save` / `memory_recall` 或 F、H 的段落写进提示词。
+- **DSH 插件模式**：需要 DSH，并把 Soulheart 作为插件安装；Document Mode 不需要 DSH 插件。
+- **A 内部心跳**：4.2.0 候选由 Host 插件 timer 提供；**不依赖也不创建 `schedule_create`/`schedule_edit` 原生任务**。没有 timer 时只显示不可运行/暂停，配置仍可管理。
+- **`dsh-memory-engine`**：不是 Soulheart 依赖。4.1.1 修复线已移除该旧依赖表述；本版本没有记忆运行时、F 日记自动写入或 H 记忆联动。
+- **外部消息通道**：可选，与 A 内部心跳无关；A 心跳不发送消息。
 
 ## 会不会改到我已有的任务、状态或插件？
 
-正常配置只会创建或修改 **Soulheart 专用**的定时任务与单独的 `rhythm.json`。项目文档要求：先备份，先说明计划；不要复用其他聊天／心跳任务的 id，不要改动其他任务、插件或配置。
+4.2.0 的 A 独立作息写入单独的 `a-routine.json`，确认后才保存；A 内部心跳只产生本地内部事件，不改 DSH 原生任务，也不会替你安装通道或记忆插件。既有 `rhythm.json`、文档备份与计划历史会保留；任何写入前先备份、预览并确认。不要手工改账本或其他插件的任务。
 
 如果你在 DSH 对话里让它配置，务必先确认它给出的计划与目标 id。配置前的回滚步骤见[开始使用](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/getting-started.md)。
 
@@ -60,11 +59,11 @@ Soulheart 不回答“机器是否拥有主观体验”这个哲学问题，也�
 
 ## 跑心跳会不会花钱？
 
-每次心跳都会触发一轮模型调用，因此可能消耗 token 或产生费用；费用取决于你的模型、服务商与 DSH 套餐。Soulheart 本身不包含模型额度，也不会代你付费。间隔越短，调用越频繁；请根据实际情况选择。
+4.2.0 的正式 A 内部心跳只产生本地内部节律事件，**不调用模型、不发消息，因此本身不消耗模型 token**。早期文档协议中用模型轮次/主动消息实现心跳的做法不属于本功能的承诺；若使用其它模型功能或主动沟通，费用由相应功能与模型服务决定。Soulheart 不包含模型额度。
 
 ## 我的数据会在哪里？
 
-`rhythm.json` 保存在本地工作区；记忆数据的位置与处理方式由 `dsh-memory-engine` 决定。请勿把真实状态、日记、任务 id 或聊天记录发布到仓库、Issue 或本 Wiki。
+`rhythm.json` 保存在你选择的本地位置；`config.json`、`a-routine.json`、计划历史与 heartbeat 账本/Host context 默认在 `$DSH_HOME/soulheart`（通常 `~/.dsh`，可用 `SOULHEART_CONFIG_FILE`/`SOULHEART_ROUTINE_FILE` 覆盖）。本版本没有记忆运行时，也没有 `dsh-memory-engine` 依赖。请勿把真实状态、日记、任务 id 或聊天记录发布到仓库、Issue 或本 Wiki。
 
 Soulheart 没有自己的远程服务器；但使用 DSH 和模型服务时，对话仍会按你所使用的服务处理。
 
