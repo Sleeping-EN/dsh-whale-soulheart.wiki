@@ -1,6 +1,6 @@
 # 常见问题（FAQ）
 
-> 当前核对：Soulheart 4.4.0 是公开最新正式版（2026-12-25 发布；控制台卡片一期、逐卡故障隔离、I 人设与表达管理）。最后更新于 2026-12-25。若本页与主仓库或某个已发布版本不一致，以[主仓库文档](https://github.com/Sleeping-EN/dsh-whale-soulheart)的对应版本为准。4.2.0 的边界与本文不符的旧描述已被标记或更新。
+> 当前核对：Soulheart 4.4.1 是公开最新正式版（2026-12-26 发布；文档治理与安装包精简补丁，运行时功能继承 4.4.0）。最后更新于 2026-12-26。若本页与主仓库或某个已发布版本不一致，以[主仓库文档](https://github.com/Sleeping-EN/dsh-whale-soulheart)的对应版本为准。
 
 ## Soulheart 到底是什么？是游戏、桌宠还是人设包？
 
@@ -10,7 +10,11 @@
 
 ## 它现在能直接安装吗？
 
-**当前公开最新版是 4.4.0（2026-12-25），可以安装 `dsh-whale-soulheart@4.4.0`。** 4.4.0 新增可点选的总览卡片、逐卡故障隔离与 I 人设和表达管理；A 作息与默认关闭的可选内部心跳、C 双主体基础心情沿用此前版本。需要 DSH 0.3.0-rc.4 或 0.3.0-rc.5、Node.js ≥22，目前仅在 Windows 实测。当前安装、升级与回退见 [4.4.0 用户指南](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.4.0-User-Guide)、[README](https://github.com/Sleeping-EN/dsh-whale-soulheart#readme) 与 [4.4.0 Release Notes](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.4.0-Release-Notes)。历史 3.4.0 原型文档仅作保留，不代表当前版本。
+**当前公开最新版是 4.4.1（2026-12-26），可以安装 `dsh-whale-soulheart@4.4.1`。** 4.4.1 是文档治理与安装包精简补丁，运行时功能、授权边界、C 双账本、I 人设与控制台语义继承 4.4.0。需要 DSH 0.3.0-rc.4 或 0.3.0-rc.5、Node.js ≥22，目前仅在 Windows 实测。当前安装、升级与回退见 [4.4.1 用户指南](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.4.1-User-Guide)、[README](https://github.com/Sleeping-EN/dsh-whale-soulheart#readme) 与 [4.4.1 Release Notes](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.4.1-Release-Notes)。
+
+## 4.4.1 是什么？
+
+4.4.1 是文档治理与安装包精简补丁：重排五入口文档导航、归档旧版材料、精简 README 与 npm 包白名单；不新增运行功能。4.4.0 的功能、授权与数据边界保持不变。详见 [4.4.1 用户指南](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.4.1-User-Guide) 与 [4.4.1 Release Notes](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.4.1-Release-Notes)。
 
 ## 4.4.0 是什么？
 
