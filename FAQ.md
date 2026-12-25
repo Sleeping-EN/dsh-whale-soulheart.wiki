@@ -1,6 +1,6 @@
 # 常见问题（FAQ）
 
-> 当前核对：Soulheart 4.3.1 是公开最新正式版（2026-12-24 发布；文档与版本一致性修复，功能基线继承 4.3.0）。最后更新于 2026-12-24。若本页与主仓库或某个已发布版本不一致，以[主仓库文档](https://github.com/Sleeping-EN/dsh-whale-soulheart)的对应版本为准。4.2.0 的边界与本文不符的旧描述已被标记或更新。
+> 当前核对：Soulheart 4.4.0 是公开最新正式版（2026-12-25 发布；控制台卡片一期、逐卡故障隔离、I 人设与表达管理）。最后更新于 2026-12-25。若本页与主仓库或某个已发布版本不一致，以[主仓库文档](https://github.com/Sleeping-EN/dsh-whale-soulheart)的对应版本为准。4.2.0 的边界与本文不符的旧描述已被标记或更新。
 
 ## Soulheart 到底是什么？是游戏、桌宠还是人设包？
 
@@ -10,11 +10,11 @@
 
 ## 它现在能直接安装吗？
 
-**当前公开最新版是 4.3.1（2026-12-24），可以安装 `dsh-whale-soulheart@4.3.1`。** 4.3.1 是文档与版本一致性修复，功能基线继承 4.3.0（C 双主体基础心情、A–H 模块状态与插件元数据/详情；A 独立作息配置与默认关闭的可选内部心跳沿用 4.2.0）。需要 DSH 0.3.0-rc.4 或 0.3.0-rc.5、Node.js ≥22，目前仅在 Windows 实测。当前安装、升级与回退见 [4.3.1 用户指南](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.3.1-User-Guide)、[README](https://github.com/Sleeping-EN/dsh-whale-soulheart#readme) 与 [4.3.1 Release Notes](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.3.1-Release-Notes)。历史 3.4.0 原型文档仅作保留，不代表当前版本。
+**当前公开最新版是 4.4.0（2026-12-25），可以安装 `dsh-whale-soulheart@4.4.0`。** 4.4.0 新增可点选的总览卡片、逐卡故障隔离与 I 人设和表达管理；A 作息与默认关闭的可选内部心跳、C 双主体基础心情沿用此前版本。需要 DSH 0.3.0-rc.4 或 0.3.0-rc.5、Node.js ≥22，目前仅在 Windows 实测。当前安装、升级与回退见 [4.4.0 用户指南](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.4.0-User-Guide)、[README](https://github.com/Sleeping-EN/dsh-whale-soulheart#readme) 与 [4.4.0 Release Notes](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.4.0-Release-Notes)。历史 3.4.0 原型文档仅作保留，不代表当前版本。
 
-## 4.3.1 是什么？
+## 4.4.0 是什么？
 
-4.3.1 是已正式发布的文档与版本一致性专项修复：补齐当前中英用户指南、C 心情实机展示、Wiki 导航、Dashboard/插件元数据/本地化文案，并修复把 4.2.0 用户指南硬编码为当前入口的检查。它不新增业务功能、不改变 A–H 架构或数据格式；功能基线继承 4.3.0。详见 [4.3.1 用户指南](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.3.1-User-Guide) 与 [4.3.1 Release Notes](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.3.1-Release-Notes)。
+4.4.0 是已正式发布的功能版本：新增按需添加的控制台总览卡片、逐卡故障隔离，以及独立于 A/H 的 I 人设与表达管理（来源、锁定、长期偏好、版本、回滚、脱敏导出与 Host 挂接验证）。A 心跳与 C 双主体账本的既有边界不变；旧 `rhythm.json.mood` 不迁移。详见 [4.4.0 用户指南](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.4.0-User-Guide) 与 [4.4.0 Release Notes](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.4.0-Release-Notes)。
 
 ## 4.3.0 的心情是什么？
 
