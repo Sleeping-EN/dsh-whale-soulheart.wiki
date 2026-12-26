@@ -1,6 +1,6 @@
 # 常见问题（FAQ）
 
-> 当前核对：Soulheart 4.4.1 是公开最新正式版（2026-12-26 发布；文档治理与安装包精简补丁，运行时功能继承 4.4.0）。最后更新于 2026-12-26。若本页与主仓库或某个已发布版本不一致，以[主仓库文档](https://github.com/Sleeping-EN/dsh-whale-soulheart)的对应版本为准。
+> 当前核对：Soulheart 4.5.0 是公开最新正式版（2026-12-26 发布；动态 A 内部心跳与最终补验）。最后更新于 2026-12-26。若本页与主仓库或某个已发布版本不一致，以[主仓库文档](https://github.com/Sleeping-EN/dsh-whale-soulheart)的对应版本为准。
 
 ## Soulheart 到底是什么？是游戏、桌宠还是人设包？
 
@@ -10,7 +10,11 @@
 
 ## 它现在能直接安装吗？
 
-**当前公开最新版是 4.4.1（2026-12-26），可以安装 `dsh-whale-soulheart@4.4.1`。** 4.4.1 是文档治理与安装包精简补丁，运行时功能、授权边界、C 双账本、I 人设与控制台语义继承 4.4.0。需要 DSH 0.3.0-rc.4 或 0.3.0-rc.5、Node.js ≥22，目前仅在 Windows 实测。当前安装、升级与回退见 [4.4.1 用户指南](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.4.1-User-Guide)、[README](https://github.com/Sleeping-EN/dsh-whale-soulheart#readme) 与 [4.4.1 Release Notes](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.4.1-Release-Notes)。
+**当前公开最新版是 4.5.0（2026-12-26），可以安装 `dsh-whale-soulheart@4.5.0`。** 4.5.0 新增动态 A 内部心跳（预览/保存/独立授权、可解释的下一次到期、重启对账与降级安全闸）及 Q166 历史摘要范围内的最小一次性调整；固定心跳默认路径、C 双主体、I 人设与控制台语义保留。需要 DSH 0.3.0-rc.4 或 0.3.0-rc.5、Node.js ≥22，目前仅在 Windows 实测。当前安装、升级与回退见 [4.5.0 用户指南](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.5.0-User-Guide)、[README](https://github.com/Sleeping-EN/dsh-whale-soulheart#readme) 与 [4.5.0 Release Notes](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.5.0-Release-Notes)。
+
+## 4.5.0 是什么？
+
+4.5.0 新增动态 A 内部心跳：动态方案先预览、保存，再单独授权；下一次到期可解释，重启复用 queued due，动态授权期间旧 4.4.1 会 fail-closed。一次性调整按 Q166 历史摘要实现最小范围（修改后重预览、接受一次、拒绝、关闭已接受未用；数值-only；禁止施压）。完整 Q166 原文仍未确认。C 双账本、I 人设、卡片布局与固定心跳默认路径保留。详见 [4.5.0 用户指南](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.5.0-User-Guide) 与 [4.5.0 Release Notes](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.5.0-Release-Notes)。
 
 ## 4.4.1 是什么？
 
