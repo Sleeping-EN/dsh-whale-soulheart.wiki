@@ -1,6 +1,6 @@
 # 常见问题（FAQ）
 
-> 当前核对：Soulheart 4.5.0 是公开最新正式版（2026-12-26 发布；动态 A 内部心跳与最终补验）。最后更新于 2026-12-26。若本页与主仓库或某个已发布版本不一致，以[主仓库文档](https://github.com/Sleeping-EN/dsh-whale-soulheart)的对应版本为准。
+> 当前核对：Soulheart 4.6.0 是公开最新正式版（2026-12-26 发布；统一自主唤醒、F 日记与受众隐私隔离）。最后更新于 2026-12-26。若本页与主仓库或某个已发布版本不一致，以[主仓库文档](https://github.com/Sleeping-EN/dsh-whale-soulheart)的对应版本为准。
 
 ## Soulheart 到底是什么？是游戏、桌宠还是人设包？
 
@@ -10,7 +10,11 @@
 
 ## 它现在能直接安装吗？
 
-**当前公开最新版是 4.5.0（2026-12-26），可以安装 `dsh-whale-soulheart@4.5.0`。** 4.5.0 新增动态 A 内部心跳（预览/保存/独立授权、可解释的下一次到期、重启对账与降级安全闸）及 Q166 历史摘要范围内的最小一次性调整；固定心跳默认路径、C 双主体、I 人设与控制台语义保留。需要 DSH 0.3.0-rc.4 或 0.3.0-rc.5、Node.js ≥22，目前仅在 Windows 实测。当前安装、升级与回退见 [4.5.0 用户指南](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.5.0-User-Guide)、[README](https://github.com/Sleeping-EN/dsh-whale-soulheart#readme) 与 [4.5.0 Release Notes](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.5.0-Release-Notes)。
+**当前公开最新版是 4.6.0（2026-12-26），可以安装 `dsh-whale-soulheart@4.6.0`。** 4.6.0 新增统一自主唤醒（默认关闭、独立授权、预算/休息/停止）与本地 F 日记（受众隔离、定时回顾、备份恢复、F 日记 Agent 工具）及控制台面板；4.5 动态心跳、C 双主体、I 人设与既有行为保留。需要 DSH 0.3.0-rc.4 或 0.3.0-rc.5、Node.js ≥22，目前仅在 Windows 实测。当前安装、升级与回退见 [4.6.0 用户指南](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.6.0-User-Guide)、[README](https://github.com/Sleeping-EN/dsh-whale-soulheart#readme) 与 [4.6.0 Release Notes](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.6.0-Release-Notes)。
+
+## 4.6.0 是什么？
+
+4.6.0 新增统一自主行为与 F 日记：自主行为默认关闭，单独确认来源、受众、模型调用、预算与动作，之后每周期才合并至多一次决策；F 日记是本地手动记录，支持预览确认、修订/追加理解、搜索/删除/导出、受众隔离、撤权完整后代闭包、单列授权的定时回顾、不能复活撤权/删除内容的备份恢复与须 Host 审批的 Agent 工具。控制台增加可选摘要卡与 F 日记/自主面板。详见 [4.6.0 用户指南](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.6.0-User-Guide) 与 [4.6.0 Release Notes](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.6.0-Release-Notes)。当前没有生产 Host 模型适配器，真实自然触发未验证。
 
 ## 4.5.0 是什么？
 
@@ -49,7 +53,7 @@ Soulheart 不回答“机器是否拥有主观体验”这个哲学问题，也�
 它们都是可选的，不想要就不要选。
 
 - **梦（B）**：给睡眠时段留下一段可回顾的叙事，让人物的“今天”与“昨夜”产生联系。它不是科学意义上的睡眠研究，也不是意识证据。
-- **日记（F）**：旧文档把日记作为连续性记录选项；旧日记得以 `memory_save` 写出的说法已随 4.1.1 修复线移除，4.2 没有日记自动写入，也没有记忆运行时。
+- **日记（F）**：4.6.0 提供本地 F 日记（独立 `f-diary.json`）：手动新增、修订、追加理解、搜索、删除、导出，写操作先预览确认；定时回顾只提醒，不写正文、不唤醒模型。旧 `diary_last` 不是运行时，不自动写 H；没有自动记录或记忆注入。
 
 如果只想保留作息与主动沟通，选 A 及需要的 G 即可。
 
@@ -58,7 +62,7 @@ Soulheart 不回答“机器是否拥有主观体验”这个哲学问题，也�
 - **DSH**：当前必需。
 - **DSH 插件模式**：需要 DSH，并把 Soulheart 作为插件安装；Document Mode 不需要 DSH 插件。
 - **A 内部心跳**：4.2.0 由 Host 插件 timer 提供；**不依赖也不创建 `schedule_create`/`schedule_edit` 原生任务**。没有 timer 时只显示不可运行/暂停，配置仍可管理。
-- **`dsh-memory-engine`**：不是 Soulheart 依赖。4.1.1 修复线已移除该旧依赖表述；本版本没有记忆运行时、F 日记自动写入或 H 记忆联动。
+- **`dsh-memory-engine`**：不是 Soulheart 依赖。4.6.0 的 F 日记是本地手动预览/确认的日记，没有自动写入、记忆运行时或 H 记忆联动；`dsh-memory-engine` 仍不是依赖。
 - **外部消息通道**：可选，与 A 内部心跳无关；A 心跳不发送消息。
 
 ## 会不会改到我已有的任务、状态或插件？
@@ -75,11 +79,11 @@ Soulheart 不回答“机器是否拥有主观体验”这个哲学问题，也�
 
 ## 跑心跳会不会花钱？
 
-4.2.0 的正式 A 内部心跳只产生本地内部节律事件，**不调用模型、不发消息，因此本身不消耗模型 token**。早期文档协议中用模型轮次/主动消息实现心跳的做法不属于本功能的承诺；若使用其它模型功能或主动沟通，费用由相应功能与模型服务决定。Soulheart 不包含模型额度。
+4.2.0 的正式 A 内部心跳只产生本地内部节律事件，**不调用模型、不发消息，因此本身不消耗模型 token**。早期文档协议中用模型轮次/主动消息实现心跳的做法不属于本功能的承诺；若使用其它模型功能或主动沟通，费用由相应功能与模型服务决定。4.6.0 的自主行为另外需要单独授权，若配置可用模型适配器才可能发起模型调用，受每日调用/Token/费用/时间硬上限；当前没有生产 Host 模型适配器，到期时报告 model-unavailable。Soulheart 不包含模型额度。
 
 ## 我的数据会在哪里？
 
-`rhythm.json` 保存在你选择的本地位置；`config.json`、`a-routine.json`、计划历史与 heartbeat 账本/Host context 默认在 `$DSH_HOME/soulheart`（通常 `~/.dsh`，可用 `SOULHEART_CONFIG_FILE`/`SOULHEART_ROUTINE_FILE` 覆盖）。本版本没有记忆运行时，也没有 `dsh-memory-engine` 依赖。请勿把真实状态、日记、任务 id 或聊天记录发布到仓库、Issue 或本 Wiki。
+`rhythm.json` 保存在你选择的本地位置；`config.json`、`a-routine.json`、F 日记/自主状态（`f-diary.json`、`f-autonomy.json`）及撤权/停止保护 sidecar、计划历史与 heartbeat 账本/Host context 默认在 `$DSH_HOME/soulheart`（通常 `~/.dsh`，可用 `SOULHEART_CONFIG_FILE`/`SOULHEART_ROUTINE_FILE` 覆盖）。本版本没有记忆运行时，也没有 `dsh-memory-engine` 依赖。请勿把真实状态、日记、任务 id 或聊天记录发布到仓库、Issue 或本 Wiki。
 
 Soulheart 没有自己的远程服务器；但使用 DSH 和模型服务时，对话仍会按你所使用的服务处理。
 

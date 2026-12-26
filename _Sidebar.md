@@ -5,13 +5,18 @@
 - [设计手记](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/Design-notes)
 - [Credits 作者与致谢](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/Credits)
 
-**4.5.0 当前正式版（2026-12-26）**
+**4.6.0 当前正式版（2026-12-26）**
+
+- [4.6.0 用户指南](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.6.0-User-Guide)
+- [4.6.0 Release Notes](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.6.0-Release-Notes)
+- [功能状态与边界](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/Scope-and-Status)
+
+**4.5.0 上一正式版（2026-12-26）**
 
 - [4.5.0 用户指南](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.5.0-User-Guide)
 - [4.5.0 Release Notes](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.5.0-Release-Notes)
-- [功能状态与边界](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/Scope-and-Status)
 
-**4.4.1 上一正式版（2026-12-26）**
+**4.4.1 更早正式版（2026-12-26）**
 
 - [4.4.1 用户指南](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.4.1-User-Guide)
 - [4.4.1 Release Notes](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.4.1-Release-Notes)

@@ -8,12 +8,18 @@ Soulheart（`dsh-whale-soulheart`）是面向 **DeepSeek Harness（DSH）** 中 
 
 ## 当前状态
 
-- **公开最新正式版：4.5.0**（2026-12-26）— [GitHub Release](https://github.com/Sleeping-EN/dsh-whale-soulheart/releases/tag/v4.5.0) · [npm](https://www.npmjs.com/package/dsh-whale-soulheart/v/4.5.0)。当前 npm `latest` 为 4.5.0。4.5.0 新增动态 A 内部心跳：许愿/手动预览、保存方案与独立授权、下一次到期与原因解释、暂停/取消、重启对账与降级安全闸，以及 Q166 历史摘要范围内的最小一次性调整。
-- 4.5.0 细节见 [4.5.0 Release Notes](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.5.0-Release-Notes) · [4.5.0 用户指南](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.5.0-User-Guide) · [主仓库 4.5.0 Release Notes](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/4.5/4.5.0-release-notes.md) · [主仓库验证记录](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/4.5/4.5.0-verification.md)。
-- 上一正式版 **4.4.1**（2026-12-26；文档治理、导航与安装包精简补丁，功能继承 4.4.0）的细节见 [4.4.1 Release Notes](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.4.1-Release-Notes) · [4.4.1 用户指南](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.4.1-User-Guide) · [主仓库验证记录](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/4.4/4.4.1-verification.md)。
-- 更早正式版：4.4.0（2026-12-25，控制台卡片一期、逐卡故障隔离与 I 人设和表达管理）、4.3.1（2026-12-24，文档与版本一致性修复，功能基线继承 4.3.0）、4.3.0（2026-12-24，C 双主体基础心情）、4.2.3（2026-12-24，首页、视觉与维护流程）、4.2.2（2026-12-24，致谢）、4.2.1（2026-12-24，致谢）、4.2.0（2026-12-24，A 作息与可选内部心跳）；4.1.1 未单独发布，其修复随 4.2.0 交付。较早细节见 [4.3.1 Release Notes](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.3.1-Release-Notes) · [4.3.0 Release Notes](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.3.0-Release-Notes) · [4.2.3 Release Notes](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/4.2/4.2.3-release-notes.md) · [4.2.0 Release Notes](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/4.2/4.2.0-release-notes.md)。
+- **公开最新正式版：4.6.0**（2026-12-26）— [GitHub Release](https://github.com/Sleeping-EN/dsh-whale-soulheart/releases/tag/v4.6.0) · [npm](https://www.npmjs.com/package/dsh-whale-soulheart/v/4.6.0)。当前 npm `latest` 为 4.6.0。4.6.0 新增统一自主唤醒与本地 F 日记：自主默认关闭、需单独确认来源/受众/模型调用/预算/动作，每周期至多一次合并决策；F 日记支持手动新增/修订/追加理解/搜索/删除/导出、受众隔离、定时回顾、备份恢复、F Agent 工具与控制台面板。
+- 4.6.0 细节见 [4.6.0 Release Notes](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.6.0-Release-Notes) · [4.6.0 用户指南](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.6.0-User-Guide) · [主仓库 4.6.0 Release Notes](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/4.6/4.6.0-release-notes.md) · [主仓库验证记录](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/4.6/4.6.0-verification.md)。
+- 上一正式版 **4.5.0**（2026-12-26；动态 A 内部心跳、一次性调整、重启对账与降级安全闸）的细节见 [4.5.0 Release Notes](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.5.0-Release-Notes) · [4.5.0 用户指南](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.5.0-User-Guide) · [主仓库验证记录](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/4.5/4.5.0-verification.md)。
+- 更早正式版：4.4.1（2026-12-26，文档治理、导航与安装包精简补丁，功能继承 4.4.0）、4.4.0（2026-12-25，控制台卡片一期、逐卡故障隔离与 I 人设和表达管理）、4.3.1（2026-12-24，文档与版本一致性修复，功能基线继承 4.3.0）、4.3.0（2026-12-24，C 双主体基础心情）、4.2.3（2026-12-24，首页、视觉与维护流程）、4.2.2（2026-12-24，致谢）、4.2.1（2026-12-24，致谢）、4.2.0（2026-12-24，A 作息与可选内部心跳）；4.1.1 未单独发布，其修复随 4.2.0 交付。较早细节见 [4.3.1 Release Notes](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.3.1-Release-Notes) · [4.3.0 Release Notes](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.3.0-Release-Notes) · [4.2.3 Release Notes](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/4.2/4.2.3-release-notes.md) · [4.2.0 Release Notes](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/4.2/4.2.0-release-notes.md)。
 
-### 4.5.0 能做什么（动态 A 内部心跳）
+### 4.6.0 能做什么（自主行为与 F 日记）
+
+- **自主行为（默认关闭）**：单独确认工作区/会话/受众/来源、模型调用、预算与动作；每周期合并日记回顾和计划检查，至多一次模型决策。安静不追加调用，休息期间不调用模型；每日调用/Token/费用/时间有硬上限。暂停或停止落盘失败时显示可重试的 `stop-pending`，重启后仍保护。
+- **F 日记（本地）**：手动新增、修订、追加理解、回顾、搜索、删除与导出，写操作先预览确认。读、搜索、导出按 Host 的 workspace/session 与显式受众过滤；撤权保护完整后代闭包，备份恢复联合校验本地与备份来源链。另有单列授权的定时回顾和须 Host 审批的 F 日记 Agent 工具。
+- **控制台与边界**：可选的两张总览卡与 `F 日记` / `自主` 面板；卡片只是读取和操作入口，不改授权、不计算成长分数。当前没有生产 Host 模型适配器，真实自然触发未验证；没有单独授权不会调用模型。
+
+### 4.5.0 功能速览（动态 A 内部心跳）
 
 - **动态 A 内部心跳**：在“作息 → 动态心跳”手动预览并保存方案，再单独授权；下一次到期按基准、作息偏移、已授权 C Agent 能量、确认的 I 数值与有界随机计算，静默窗可顺延。
 - **一次性调整**：Agent/Dashboard 可预览数值-only 有界偏移；用户可修改后重预览、只接受一次、拒绝或关闭已接受未用。只在下一次新排定周期生效一次。
@@ -29,14 +35,14 @@ Soulheart（`dsh-whale-soulheart`）是面向 **DeepSeek Harness（DSH）** 中 
 
 - **A 独立作息配置**：在“作息”页或对话里预览时区、跨日睡眠/清醒窗口、临时覆盖与预计下一次心跳；确认后才保存 `a-routine.json`，不修改旧 `rhythm.json`。
 - **可选 A 内部心跳（默认关闭）**：用户单独确认并绑定宿主会话/周期后，才用 DSH Host timer 产生内部节律事件；可暂停/恢复/取消。它不发消息、不唤醒 Agent、不调用模型、不创建原生 DSH schedule 任务。
-- 详细安装、升级、回退与边界：[4.5.0 用户指南](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.5.0-User-Guide) · [A 作息与内部心跳](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/A-Routine-Heartbeat) · [功能状态与边界](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/Scope-and-Status)。
+- 详细安装、升级、回退与边界：[4.6.0 用户指南](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.6.0-User-Guide) · [A 作息与内部心跳](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/A-Routine-Heartbeat) · [功能状态与边界](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/Scope-and-Status)。
 
 ## 从这里开始
 
 - [项目 README](https://github.com/Sleeping-EN/dsh-whale-soulheart) —— 项目是什么、模块概览与快速开始
-- [4.5.0 用户指南](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.5.0-User-Guide) —— 动态心跳、一次性调整、离线重试与安装/升级/回退
+- [4.6.0 用户指南](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.6.0-User-Guide) —— 自主授权与停止、F 日记、受众隔离、安装/升级/回退
 - [A 作息与内部心跳用户指南](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/A-Routine-Heartbeat) —— 配置、预览、单独授权、静默时间、暂停/恢复/取消与故障处理
-- [4.5.0 Release Notes（Wiki）](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.5.0-Release-Notes) —— 动态心跳、Q166 边界、升级/回退与最终验证
+- [4.6.0 Release Notes（Wiki）](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.6.0-Release-Notes) —— 自主行为、F 日记、受众隐私、升级/回退与最终验证
 - [4.3.0 Release Notes（Wiki）](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.3.0-Release-Notes) —— C 双主体心情、确认与删除备份边界、升级与回退
 - [功能状态与边界](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/Scope-and-Status) —— 已实现、实验性/研究、未来规划
 - [README 的 4.2.0 Release Notes（历史）](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/4.2/4.2.0-release-notes.md)
