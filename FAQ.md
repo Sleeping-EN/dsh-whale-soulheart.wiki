@@ -1,6 +1,6 @@
 # 常见问题（FAQ）
 
-> 当前核对：Soulheart 4.7.1 是公开最新正式版（2026-12-26 发布；发布规范与文档状态轻量修订，功能继承 4.7.0）。最后更新于 2026-12-26。若本页与主仓库或某个已发布版本不一致，以[主仓库文档](https://github.com/Sleeping-EN/dsh-whale-soulheart)的对应版本为准。
+> 当前核对：Soulheart 4.7.2 是公开最新正式版（2026-12-27 发布；双模式定义与文档版任务归属/撤销保护规则修订，功能继承 4.7.1）。最后更新于 2026-12-27。若本页与主仓库或某个已发布版本不一致，以[主仓库文档](https://github.com/Sleeping-EN/dsh-whale-soulheart)的对应版本为准。
 
 ## Soulheart 到底是什么？是游戏、桌宠还是人设包？
 
@@ -10,7 +10,11 @@
 
 ## 它现在能直接安装吗？
 
-**当前公开最新版是 4.7.1（2026-12-26），可以安装 `dsh-whale-soulheart@4.7.1`。** 4.7.1 是轻量发布规范修订，功能继承 4.7.0：4.7.0 新增默认关闭的 G 主动沟通第一阶段（本地提醒中心、F 定时回顾元数据、独立决策接口）；4.6 的统一自主唤醒、F 日记与受众隔离，4.5 动态心跳、C 双主体、I 人设与既有行为保留。需要 DSH 0.3.0-rc.4 或 0.3.0-rc.5、Node.js ≥22，目前仅在 Windows 实测。当前安装、升级与回退见 [4.7.1 用户指南](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.7.1-User-Guide)、[README](https://github.com/Sleeping-EN/dsh-whale-soulheart#readme) 与 [4.7.1 Release Notes](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.7.1-Release-Notes)。
+**当前公开最新版是 4.7.2（2026-12-27），可以安装 `dsh-whale-soulheart@4.7.2`。** 4.7.2 是双模式定义纠偏与文档版任务归属、撤销保护规则修订，功能继承 4.7.1：插件版是核心维护路径，文档版是可选使用形式，不承诺永久维护。4.7.1 固定发布流程；4.7.0 新增默认关闭的 G 主动沟通第一阶段（本地提醒中心、F 定时回顾元数据、独立决策接口）；4.6 的统一自主唤醒、F 日记与受众隔离，4.5 动态心跳、C 双主体、I 人设与既有行为保留。需要 DSH 0.3.0-rc.4 或 0.3.0-rc.5、Node.js ≥22，目前仅在 Windows 实测。当前安装、升级与回退见 [4.7.2 用户指南](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.7.2-User-Guide)、[README](https://github.com/Sleeping-EN/dsh-whale-soulheart#readme) 与 [4.7.2 Release Notes](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.7.2-Release-Notes)。
+
+## 4.7.2 是什么？
+
+4.7.2 是双模式定义与文档版任务归属、撤销保护规则修订，运行时功能继承 4.7.1。**插件版是核心维护路径，文档版是可选使用形式，不承诺永久维护或与插件版功能对等**；文档版把完整配置提示词交给现有 DSH，无需安装插件。同一职责只有一个执行方：插件版已承担 A 心跳等职责时，文档版不新建第二份心跳或 DSH 定时任务、不擅停插件授权。文档版创建或修改任务后记录真实任务 ID 与用户可读归属清单；撤销只删除本轮明确创建且可核归属的任务、只恢复本轮修改前值、保留后来新增内容，归属不明或冲突时先暂停说明。详见 [4.7.2 用户指南](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.7.2-User-Guide) 与 [4.7.2 Release Notes](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.7.2-Release-Notes)。
 
 ## 4.7.1 是什么？
 
