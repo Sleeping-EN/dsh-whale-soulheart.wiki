@@ -8,10 +8,21 @@ Soulheart（`dsh-whale-soulheart`）是面向 **DeepSeek Harness（DSH）** 中 
 
 ## 当前状态
 
-- **公开最新正式版：4.6.0**（2026-12-26）— [GitHub Release](https://github.com/Sleeping-EN/dsh-whale-soulheart/releases/tag/v4.6.0) · [npm](https://www.npmjs.com/package/dsh-whale-soulheart/v/4.6.0)。当前 npm `latest` 为 4.6.0。4.6.0 新增统一自主唤醒与本地 F 日记：自主默认关闭、需单独确认来源/受众/模型调用/预算/动作，每周期至多一次合并决策；F 日记支持手动新增/修订/追加理解/搜索/删除/导出、受众隔离、定时回顾、备份恢复、F Agent 工具与控制台面板。
-- 4.6.0 细节见 [4.6.0 Release Notes](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.6.0-Release-Notes) · [4.6.0 用户指南](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.6.0-User-Guide) · [主仓库 4.6.0 Release Notes](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/4.6/4.6.0-release-notes.md) · [主仓库验证记录](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/4.6/4.6.0-verification.md)。
-- 上一正式版 **4.5.0**（2026-12-26；动态 A 内部心跳、一次性调整、重启对账与降级安全闸）的细节见 [4.5.0 Release Notes](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.5.0-Release-Notes) · [4.5.0 用户指南](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.5.0-User-Guide) · [主仓库验证记录](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/4.5/4.5.0-verification.md)。
-- 更早正式版：4.4.1（2026-12-26，文档治理、导航与安装包精简补丁，功能继承 4.4.0）、4.4.0（2026-12-25，控制台卡片一期、逐卡故障隔离与 I 人设和表达管理）、4.3.1（2026-12-24，文档与版本一致性修复，功能基线继承 4.3.0）、4.3.0（2026-12-24，C 双主体基础心情）、4.2.3（2026-12-24，首页、视觉与维护流程）、4.2.2（2026-12-24，致谢）、4.2.1（2026-12-24，致谢）、4.2.0（2026-12-24，A 作息与可选内部心跳）；4.1.1 未单独发布，其修复随 4.2.0 交付。较早细节见 [4.3.1 Release Notes](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.3.1-Release-Notes) · [4.3.0 Release Notes](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.3.0-Release-Notes) · [4.2.3 Release Notes](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/4.2/4.2.3-release-notes.md) · [4.2.0 Release Notes](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/4.2/4.2.0-release-notes.md)。
+- **公开最新正式版：4.7.1**（2026-12-26）— [GitHub Release](https://github.com/Sleeping-EN/dsh-whale-soulheart/releases/tag/v4.7.1) · [npm](https://www.npmjs.com/package/dsh-whale-soulheart/v/4.7.1)。当前 npm `latest` 为 4.7.1。4.7.1 是轻量发布规范修订，功能继承 4.7.0：固定发布顺序为「功能验收 → 正式化文案 → 最终打包 → 差异专项复审 → 发布」；当前入口与发布状态已正式化。
+- 4.7.1 细节见 [4.7.1 Release Notes](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.7.1-Release-Notes) · [4.7.1 用户指南](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.7.1-User-Guide) · [主仓库验证记录](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/4.7/4.7.1-verification.md)。
+- 上一正式版 **4.7.0**（2026-12-26；G 主动沟通第一阶段、本地提醒中心与独立决策接口）的细节见 [主仓库 4.7.0 Release Notes](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/4.7/4.7.0-release-notes.md) · [主仓库 4.7.0 用户指南](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/4.7/4.7.0-user-guide.md) · [主仓库验证记录](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/4.7/4.7.0-verification.md)。
+- 更早正式版包括 **4.6.0**（自主行为与 F 日记）、**4.5.0**（动态 A 内部心跳）、**4.4.1**（文档治理与包精简）。较早细节见 [4.6.0 Release Notes](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.6.0-Release-Notes) · [4.6.0 用户指南](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.6.0-User-Guide) 与 [主仓库 CHANGELOG](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/CHANGELOG.md)。
+
+### 4.7.1 发布规范修订
+
+- **固定发布顺序**：功能验收 → 正式化文案 → 最终打包 → 差异专项复审 → 发布。功能验收通过后才正式化文案；最终打包后只做差异专项复审，复审通过并取得发布许可后使用同一提交与同一 tar 发布，不再重建。
+- **本版范围**：仅发布规范、版本入口、状态文案与由它们触发的客户端构建；没有运行时功能变化。发布规范全文见 [主仓库发布清单](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/publishing.md)。
+
+### 4.7.0 能做什么（G 主动沟通第一阶段）
+
+- **G 主动沟通，默认关闭**：只读取 F 已确认定时回顾元数据的稳定 ID、到期时间与作用域，不复制正文、不创建第二份预约、不调用模型、不外部投递。
+- **本地提醒中心是唯一真实通道**：只在插件打开/刷新后可见，没有桌面通知、后台唤醒或送达确认。
+- **决策与保护**：合成候选与用户委托共用决策接口，支持静默、日/周上限、最短间隔、持久去重与 drop 终止、暂停/停止、stop-pending 保护与来源撤权/取消失效；F 原预约不因停止 G 而取消。详见 [4.7.0 Release Notes](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/4.7/4.7.0-release-notes.md) 与 [4.7.0 用户指南](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/4.7/4.7.0-user-guide.md)。
 
 ### 4.6.0 能做什么（自主行为与 F 日记）
 
@@ -35,14 +46,14 @@ Soulheart（`dsh-whale-soulheart`）是面向 **DeepSeek Harness（DSH）** 中 
 
 - **A 独立作息配置**：在“作息”页或对话里预览时区、跨日睡眠/清醒窗口、临时覆盖与预计下一次心跳；确认后才保存 `a-routine.json`，不修改旧 `rhythm.json`。
 - **可选 A 内部心跳（默认关闭）**：用户单独确认并绑定宿主会话/周期后，才用 DSH Host timer 产生内部节律事件；可暂停/恢复/取消。它不发消息、不唤醒 Agent、不调用模型、不创建原生 DSH schedule 任务。
-- 详细安装、升级、回退与边界：[4.6.0 用户指南](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.6.0-User-Guide) · [A 作息与内部心跳](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/A-Routine-Heartbeat) · [功能状态与边界](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/Scope-and-Status)。
+- 详细安装、升级、回退与边界：[4.7.1 用户指南](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.7.1-User-Guide) · [A 作息与内部心跳](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/A-Routine-Heartbeat) · [功能状态与边界](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/Scope-and-Status)。
 
 ## 从这里开始
 
 - [项目 README](https://github.com/Sleeping-EN/dsh-whale-soulheart) —— 项目是什么、模块概览与快速开始
-- [4.6.0 用户指南](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.6.0-User-Guide) —— 自主授权与停止、F 日记、受众隔离、安装/升级/回退
+- [4.7.1 用户指南](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.7.1-User-Guide) —— 发布规范修订、安装/升级/回退与 G 本地提醒等的当前说明
 - [A 作息与内部心跳用户指南](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/A-Routine-Heartbeat) —— 配置、预览、单独授权、静默时间、暂停/恢复/取消与故障处理
-- [4.6.0 Release Notes（Wiki）](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.6.0-Release-Notes) —— 自主行为、F 日记、受众隐私、升级/回退与最终验证
+- [4.7.1 Release Notes（Wiki）](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.7.1-Release-Notes) —— 发布规范修订、兼容性、边界与最终验证
 - [4.3.0 Release Notes（Wiki）](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.3.0-Release-Notes) —— C 双主体心情、确认与删除备份边界、升级与回退
 - [功能状态与边界](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/Scope-and-Status) —— 已实现、实验性/研究、未来规划
 - [README 的 4.2.0 Release Notes（历史）](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/4.2/4.2.0-release-notes.md)

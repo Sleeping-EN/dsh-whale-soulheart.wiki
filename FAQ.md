@@ -1,6 +1,6 @@
 # 常见问题（FAQ）
 
-> 当前核对：Soulheart 4.6.0 是公开最新正式版（2026-12-26 发布；统一自主唤醒、F 日记与受众隐私隔离）。最后更新于 2026-12-26。若本页与主仓库或某个已发布版本不一致，以[主仓库文档](https://github.com/Sleeping-EN/dsh-whale-soulheart)的对应版本为准。
+> 当前核对：Soulheart 4.7.1 是公开最新正式版（2026-12-26 发布；发布规范与文档状态轻量修订，功能继承 4.7.0）。最后更新于 2026-12-26。若本页与主仓库或某个已发布版本不一致，以[主仓库文档](https://github.com/Sleeping-EN/dsh-whale-soulheart)的对应版本为准。
 
 ## Soulheart 到底是什么？是游戏、桌宠还是人设包？
 
@@ -10,7 +10,15 @@
 
 ## 它现在能直接安装吗？
 
-**当前公开最新版是 4.6.0（2026-12-26），可以安装 `dsh-whale-soulheart@4.6.0`。** 4.6.0 新增统一自主唤醒（默认关闭、独立授权、预算/休息/停止）与本地 F 日记（受众隔离、定时回顾、备份恢复、F 日记 Agent 工具）及控制台面板；4.5 动态心跳、C 双主体、I 人设与既有行为保留。需要 DSH 0.3.0-rc.4 或 0.3.0-rc.5、Node.js ≥22，目前仅在 Windows 实测。当前安装、升级与回退见 [4.6.0 用户指南](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.6.0-User-Guide)、[README](https://github.com/Sleeping-EN/dsh-whale-soulheart#readme) 与 [4.6.0 Release Notes](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.6.0-Release-Notes)。
+**当前公开最新版是 4.7.1（2026-12-26），可以安装 `dsh-whale-soulheart@4.7.1`。** 4.7.1 是轻量发布规范修订，功能继承 4.7.0：4.7.0 新增默认关闭的 G 主动沟通第一阶段（本地提醒中心、F 定时回顾元数据、独立决策接口）；4.6 的统一自主唤醒、F 日记与受众隔离，4.5 动态心跳、C 双主体、I 人设与既有行为保留。需要 DSH 0.3.0-rc.4 或 0.3.0-rc.5、Node.js ≥22，目前仅在 Windows 实测。当前安装、升级与回退见 [4.7.1 用户指南](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.7.1-User-Guide)、[README](https://github.com/Sleeping-EN/dsh-whale-soulheart#readme) 与 [4.7.1 Release Notes](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.7.1-Release-Notes)。
+
+## 4.7.1 是什么？
+
+4.7.1 是发布流程与文档状态的轻量修订，功能继承 4.7.0。它固定了发布顺序「功能验收 → 正式化文案 → 最终打包 → 差异专项复审 → 发布」：先完成功能验收，再正式化文案，从正式化提交最终打包，之后只做差异专项复审，通过后使用同一提交与同一 tar 发布。4.7.1 没有新增运行时功能。详见 [4.7.1 用户指南](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.7.1-User-Guide) 与 [4.7.1 Release Notes](https://github.com/Sleeping-EN/dsh-whale-soulheart/wiki/4.7.1-Release-Notes)。
+
+## 4.7.0 是什么？
+
+4.7.0 新增默认关闭的 G 主动沟通第一阶段：只读 F 已确认定时回顾的元数据（不复制正文），把最小提醒放入插件内本地提醒中心，只在打开或刷新后可见；提供独立决策接口、静默、日/周上限、最短间隔、持久去重、暂停/停止与来源失效保护。唯一真实通道为本地提醒中心，当前没有生产模型适配器，真实模型自然触发未验证。详见[主仓库 4.7.0 用户指南](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/4.7/4.7.0-user-guide.md)与[主仓库 4.7.0 Release Notes](https://github.com/Sleeping-EN/dsh-whale-soulheart/blob/main/docs/4.7/4.7.0-release-notes.md)。
 
 ## 4.6.0 是什么？
 
